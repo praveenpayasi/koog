@@ -1,0 +1,12 @@
+### device
+motorola
+moto g34 5G
+15
+35
+SM6375
+green
+motorola/fogos_g/fogos:15/V1UGS35H.75-14-9-3-1-6/b3ca59-3bb3cb:user/release-keys
+### pm path com.google.android.aicore
+exit=1
+### pm list packages | grep -i aicore
+exit=1

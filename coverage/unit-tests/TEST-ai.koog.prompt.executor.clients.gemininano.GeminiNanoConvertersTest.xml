@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-26T13:51:27.680Z" hostname="MB-MAACOR00041.local" time="0.326">
+  <properties/>
+  <testcase name="testParamsAreForwarded" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.143"/>
+  <testcase name="testFinishReasonMapping" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.003"/>
+  <testcase name="testPromptWithoutUserContentIsRejected" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.109"/>
+  <testcase name="testNumberOfChoicesOverrideAndDefaults" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.001"/>
+  <testcase name="testSystemUserAndAssistantMessagesMapToRequest" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.004"/>
+  <testcase name="testTemperatureAboveMlKitRangeIsRejected" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.0"/>
+  <testcase name="testResponseWithoutUsageHasNullTokenCounts" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.013"/>
+  <testcase name="testResponseMapsCandidatesThoughtsAndUsage" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.006"/>
+  <testcase name="testStructuredOutputIsRejected" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.006"/>
+  <testcase name="testMultipleSystemMessagesAreJoinedAndConsecutiveRolesAreMerged" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.0"/>
+  <testcase name="testAssistantReasoningIsDroppedFromHistory" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.0"/>
+  <testcase name="testAttachmentsAreRejected" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.004"/>
+  <testcase name="testToolCallsInHistoryAreRejected" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.001"/>
+  <testcase name="testMistypedAdditionalPropertyIsRejectedWithItsKey" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoConvertersTest" time="0.034"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

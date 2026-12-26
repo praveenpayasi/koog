@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" tests="30" failures="0" errors="0" skipped="5" time="23.904" timestamp="2026-12-26T13:53:53" hostname="localhost">
+  <properties>
+    <property name="device" value="moto g34 5G - 15" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="scenario[I1 Client needs no model file or path]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="1.429" />
+  <testcase name="scenario[I2 checkAvailability() asks AICore for all 4 models]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.903" />
+  <testcase name="scenario[I3 Graceful fallback when Nano is not ready]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.82" />
+  <testcase name="scenario[I4 AIAgent with MultiLLMPromptExecutor on Nano Full]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.811" />
+  <testcase name="scenario[R1 warmup()]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.727" />
+  <testcase name="scenario[R2 execute()]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.721" />
+  <testcase name="scenario[R3 executeStreaming()]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.754" />
+  <testcase name="scenario[R4 executeMultipleChoices(numberOfChoices = 2)]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.688" />
+  <testcase name="scenario[R5 All params + enableThinking reach AICore]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.699" />
+  <testcase name="scenario[R6 download() mirrors AICore; re-check availability after Completed]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.741" />
+  <testcase name="scenario[C1 Raw ML Kit status + generateContent match the client]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.775" />
+  <testcase name="scenario[C2 Raw ML Kit download() matches the client's statuses]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.716" />
+  <testcase name="scenario[H1 Generation returns text, finish reason, usage]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.753">
+    <skipped />
+  </testcase>
+  <testcase name="scenario[H2 Streaming emits text deltas then End]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.704">
+    <skipped />
+  </testcase>
+  <testcase name="scenario[H3 Multiple candidates (numberOfChoices = 3)]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.698">
+    <skipped />
+  </testcase>
+  <testcase name="scenario[H4 Thinking mode returns MessagePart.Reasoning]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.714">
+    <skipped />
+  </testcase>
+  <testcase name="scenario[H5 Download progress Started → Progress → Completed]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.713">
+    <skipped />
+  </testcase>
+  <testcase name="scenario[V1 Tools are rejected (execute + streaming)]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.735" />
+  <testcase name="scenario[V2 Model from another provider is rejected]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.675" />
+  <testcase name="scenario[V3 Image attachment is rejected]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.769" />
+  <testcase name="scenario[V4 Tool call in history is rejected]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.768" />
+  <testcase name="scenario[V5 Structured output (schema) is rejected]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.693" />
+  <testcase name="scenario[V6 System-only prompt is rejected]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.696" />
+  <testcase name="scenario[V7 Mistyped param names its key]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.66" />
+  <testcase name="scenario[V8 Out-of-range topP rejected by ML Kit builder]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.715" />
+  <testcase name="scenario[V9 numberOfChoices = 9 rejected by ML Kit builder]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.711" />
+  <testcase name="scenario[V10 Multiple choices need the capability]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.707" />
+  <testcase name="scenario[V11 moderate() is unsupported]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.715" />
+  <testcase name="scenario[L1 addCustomModel overrides by id, rejects unknown ids]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.717" />
+  <testcase name="scenario[L2 close() is idempotent; use after close fails]" classname="ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest" time="0.682" />
+</testsuite>

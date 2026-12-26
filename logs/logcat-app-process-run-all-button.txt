@@ -1,0 +1,930 @@
+12-26 19:25:35.050  8641  8641 I KoogNanoE2E: === Run started on DeviceInfo(device=motorola moto g34 5G, os=Android 15 (API 35), soc=QTI SM6375, aiCore=NOT installed) ===
+12-26 19:25:35.050  8641  8641 I KoogNanoE2E: [PASS] I1 Client needs no model file or path | no AICore call | 1 ms | GeminiNanoLLMClient() built with the default config: no model path, no file. ⏎ provider=android-gemini-nano, models=[gemini-nano-full, gemini-nano-fast, gemini-nano-full-preview, gemini-nano-fast-preview]
+12-26 19:25:35.059  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.060  8641  8641 I KoogNanoE2E: [PASS] I2 checkAvailability() asks AICore for all 4 models | real AICore call | 6 ms | gemini-nano-full → Unavailable ⏎ gemini-nano-fast → Unavailable ⏎ gemini-nano-full-preview → Unavailable ⏎ gemini-nano-fast-preview → Unavailable
+12-26 19:25:35.062  8641  8641 I KoogNanoE2E: [PASS] I3 Graceful fallback when Nano is not ready | real AICore call | 2 ms | checkAvailability() → Unavailable → routed to Canned fallback (canned-fallback) ⏎ answer="pong (from fallback client)"
+12-26 19:25:35.064  8641  8641 W System.err: [main] INFO ai.koog.agents.core.agent.entity.AIAgentSubgraphBase - No enforced execution point, starting from __start__ [single_run, single_run, 24469723-a747-45ce-a1ba-a387b1d84715]
+12-26 19:25:35.066  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.077  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.079  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.082  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.084  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.087  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.089  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.091  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.093  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.098  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.100  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.105  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.107  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.109  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.111  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.112  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.114  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.118  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.120  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.121  8641  8641 W System.err: [main] ERROR ai.koog.agents.core.agent.entity.SimpleAIAgentNodeImpl - Error executing node (name: nodeCallLLM): Error from client: GeminiNanoLLMClient
+12-26 19:25:35.121  8641  8641 W System.err: Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.121  8641  8641 W System.err: ai.koog.prompt.executor.clients.LLMClientException: Error from client: GeminiNanoLLMClient
+12-26 19:25:35.121  8641  8641 W System.err: Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.121  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.toClientException(GeminiNanoLLMClient.kt:279)
+12-26 19:25:35.121  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.execute(GeminiNanoLLMClient.kt:314)
+12-26 19:25:35.121  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient$execute$1.invokeSuspend(GeminiNanoLLMClient.kt:15)
+12-26 19:25:35.121  8641  8641 W System.err: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-26 19:25:35.122  8641  8641 W System.err: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:98)
+12-26 19:25:35.122  8641  8641 W System.err: 	at android.os.Handler.handleCallback(Handler.java:1001)
+12-26 19:25:35.122  8641  8641 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:105)
+12-26 19:25:35.122  8641  8641 W System.err: 	at android.os.Looper.loopOnce(Looper.java:268)
+12-26 19:25:35.122  8641  8641 W System.err: 	at android.os.Looper.loop(Looper.java:384)
+12-26 19:25:35.122  8641  8641 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8936)
+12-26 19:25:35.122  8641  8641 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 19:25:35.122  8641  8641 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-26 19:25:35.122  8641  8641 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:907)
+12-26 19:25:35.122  8641  8641 W System.err: Caused by: com.google.mlkit.genai.common.GenAiException: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.122  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzb(com.google.mlkit:genai-prompt@@1.0.0:3)
+12-26 19:25:35.122  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzu(com.google.mlkit:genai-prompt@@1.0.0:2)
+12-26 19:25:35.122  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzt(com.google.mlkit:genai-prompt@@1.0.0:4)
+12-26 19:25:35.122  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbck.zzS(com.google.mlkit:genai-prompt@@1.0.0:1)
+12-26 19:25:35.122  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzaem.zzC(com.google.mlkit:genai-prompt@@1.0.0:24)
+12-26 19:25:35.122  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzaem.generateContent(com.google.mlkit:genai-prompt@@1.0.0:2)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.MlKitGeminiNanoModel.generateContent(GeminiNanoModel.kt:57)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.execute(GeminiNanoLLMClient.kt:144)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.prompt.executor.llms.MultiLLMPromptExecutor.execute$suspendImpl(MultiLLMPromptExecutor.kt:191)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.prompt.executor.llms.MultiLLMPromptExecutor.execute(MultiLLMPromptExecutor.kt:0)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.feature.ContextualPromptExecutor.execute(ContextualPromptExecutor.kt:70)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.prompt.processor.PromptExecutorExtensionKt.executeProcessed(PromptExecutorExtension.kt:30)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMReadSessionCommon.execute(AIAgentLLMReadSessionCommon.kt:87)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMReadSessionCommon.requestLLM(AIAgentLLMReadSessionCommon.kt:103)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMWriteSessionCommon.requestLLM(AIAgentLLMWriteSessionCommon.kt:182)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invokeSuspend(AIAgentNodes.kt:104)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invoke(AIAgentNodes.kt:8)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invoke(AIAgentNodes.kt:4)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invokeSuspend(AIAgentLLMContextCommon.kt:194)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invoke(AIAgentLLMContextCommon.kt:8)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invoke(AIAgentLLMContextCommon.kt:2)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.lock.RWLock.withWriteLock(RWLock.kt:80)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon.writeSession$suspendImpl(AIAgentLLMContextCommon.kt:179)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon.writeSession(AIAgentLLMContextCommon.kt:0)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invokeSuspend(AIAgentNodes.kt:100)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invoke(AIAgentNodes.kt:11)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invoke(AIAgentNodes.kt:6)
+12-26 19:25:35.122  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.SimpleAIAgentNodeImpl.execute$suspendImpl(AIAgentNode.kt:197)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.SimpleAIAgentNodeImpl.execute(AIAgentNode.kt:0)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentNodeBase.executeUnsafe(AIAgentNode.kt:134)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.executeWithInnerContext(AIAgentSubgraph.kt:303)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.execute$suspendImpl(AIAgentSubgraph.kt:214)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.execute(AIAgentSubgraph.kt:0)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute$suspendImpl(AIAgentGraphStrategy.kt:77)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute(AIAgentGraphStrategy.kt:0)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute(AIAgentGraphStrategy.kt:43)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invokeSuspend(AIAgentRunSessionImpl.kt:88)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invoke(AIAgentRunSessionImpl.kt:8)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invoke(AIAgentRunSessionImpl.kt:2)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl.withPreparedPipeline(AIAgentRunSessionImpl.kt:153)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl.run(AIAgentRunSessionImpl.kt:67)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentRunSession.run$default(AIAgentRunSession.kt:57)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentBase.run$suspendImpl(AIAgentBase.kt:74)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentBase.run(AIAgentBase.kt:0)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgent.run$default(AIAgent.kt:41)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invokeSuspend(NanoScenarios.kt:204)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invoke(NanoScenarios.kt:8)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invoke(NanoScenarios.kt:2)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenariosKt.realAiCoreCall(NanoScenarios.kt:600)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenariosKt.access$realAiCoreCall(NanoScenarios.kt:1)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invokeSuspend(NanoScenarios.kt:202)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invoke(NanoScenarios.kt:8)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invoke(NanoScenarios.kt:4)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios.run(NanoScenarios.kt:513)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.E2eViewModel$runAll$1.invokeSuspend(MainActivity.kt:77)
+12-26 19:25:35.123  8641  8641 W System.err: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-26 19:25:35.123  8641  8641 W System.err: 	at kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:375)
+12-26 19:25:35.123  8641  8641 W System.err: 	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)
+12-26 19:25:35.123  8641  8641 W System.err: 	at kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)
+12-26 19:25:35.123  8641  8641 W System.err: 	at kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)
+12-26 19:25:35.123  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)
+12-26 19:25:35.123  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt.launch(dex-id-bea1444a8a8d8b04ec6a2e9f0d04048307ba477d-21593:1)
+12-26 19:25:35.123  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)
+12-26 19:25:35.123  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt.launch$default(dex-id-bea1444a8a8d8b04ec6a2e9f0d04048307ba477d-21594:1)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.E2eViewModel.runAll(MainActivity.kt:72)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.MainActivity$onCreate$1$1$1$1$1.invoke(MainActivity.kt:130)
+12-26 19:25:35.123  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.MainActivity$onCreate$1$1$1$1$1.invoke(MainActivity.kt:130)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+12-26 19:25:35.123  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+12-26 19:25:35.123  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.123  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.123  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.123  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.124  8641  8641 W System.err: 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:479)
+12-26 19:25:35.124  8641  8641 W System.err: 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1992)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.app.Activity.dispatchTouchEvent(Activity.java:4664)
+12-26 19:25:35.124  8641  8641 W System.err: 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:437)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.View.dispatchPointerEvent(View.java:16780)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:8337)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:8094)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7488)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7545)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7511)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7677)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7519)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7734)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7492)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7545)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7511)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7519)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7492)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10791)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10707)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10668)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10959)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:302)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.os.MessageQueue.nativePollOnce(Native Method)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.os.MessageQueue.next(MessageQueue.java:353)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.os.Looper.loopOnce(Looper.java:209)
+12-26 19:25:35.124  8641  8641 W System.err: 	... 5 more
+12-26 19:25:35.124  8641  8641 W System.err: [main] ERROR ai.koog.agents.core.agent.entity.AIAgentSubgraphBase - Exception during executing subgraph 'single_run': Error from client: GeminiNanoLLMClient
+12-26 19:25:35.124  8641  8641 W System.err: Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.124  8641  8641 W System.err: ai.koog.prompt.executor.clients.LLMClientException: Error from client: GeminiNanoLLMClient
+12-26 19:25:35.124  8641  8641 W System.err: Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.124  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.toClientException(GeminiNanoLLMClient.kt:279)
+12-26 19:25:35.124  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.execute(GeminiNanoLLMClient.kt:314)
+12-26 19:25:35.124  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient$execute$1.invokeSuspend(GeminiNanoLLMClient.kt:15)
+12-26 19:25:35.124  8641  8641 W System.err: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-26 19:25:35.124  8641  8641 W System.err: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:98)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.os.Handler.handleCallback(Handler.java:1001)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:105)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.os.Looper.loopOnce(Looper.java:268)
+12-26 19:25:35.124  8641  8641 W System.err: 	at android.os.Looper.loop(Looper.java:384)
+12-26 19:25:35.125  8641  8641 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8936)
+12-26 19:25:35.125  8641  8641 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 19:25:35.125  8641  8641 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-26 19:25:35.125  8641  8641 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:907)
+12-26 19:25:35.125  8641  8641 W System.err: Caused by: com.google.mlkit.genai.common.GenAiException: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.125  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzb(com.google.mlkit:genai-prompt@@1.0.0:3)
+12-26 19:25:35.125  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzu(com.google.mlkit:genai-prompt@@1.0.0:2)
+12-26 19:25:35.125  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzt(com.google.mlkit:genai-prompt@@1.0.0:4)
+12-26 19:25:35.125  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbck.zzS(com.google.mlkit:genai-prompt@@1.0.0:1)
+12-26 19:25:35.125  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzaem.zzC(com.google.mlkit:genai-prompt@@1.0.0:24)
+12-26 19:25:35.125  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzaem.generateContent(com.google.mlkit:genai-prompt@@1.0.0:2)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.MlKitGeminiNanoModel.generateContent(GeminiNanoModel.kt:57)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.execute(GeminiNanoLLMClient.kt:144)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.prompt.executor.llms.MultiLLMPromptExecutor.execute$suspendImpl(MultiLLMPromptExecutor.kt:191)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.prompt.executor.llms.MultiLLMPromptExecutor.execute(MultiLLMPromptExecutor.kt:0)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.feature.ContextualPromptExecutor.execute(ContextualPromptExecutor.kt:70)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.prompt.processor.PromptExecutorExtensionKt.executeProcessed(PromptExecutorExtension.kt:30)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMReadSessionCommon.execute(AIAgentLLMReadSessionCommon.kt:87)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMReadSessionCommon.requestLLM(AIAgentLLMReadSessionCommon.kt:103)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMWriteSessionCommon.requestLLM(AIAgentLLMWriteSessionCommon.kt:182)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invokeSuspend(AIAgentNodes.kt:104)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invoke(AIAgentNodes.kt:8)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invoke(AIAgentNodes.kt:4)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invokeSuspend(AIAgentLLMContextCommon.kt:194)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invoke(AIAgentLLMContextCommon.kt:8)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invoke(AIAgentLLMContextCommon.kt:2)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.lock.RWLock.withWriteLock(RWLock.kt:80)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon.writeSession$suspendImpl(AIAgentLLMContextCommon.kt:179)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon.writeSession(AIAgentLLMContextCommon.kt:0)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invokeSuspend(AIAgentNodes.kt:100)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invoke(AIAgentNodes.kt:11)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invoke(AIAgentNodes.kt:6)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.SimpleAIAgentNodeImpl.execute$suspendImpl(AIAgentNode.kt:197)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.SimpleAIAgentNodeImpl.execute(AIAgentNode.kt:0)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentNodeBase.executeUnsafe(AIAgentNode.kt:134)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.executeWithInnerContext(AIAgentSubgraph.kt:303)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.execute$suspendImpl(AIAgentSubgraph.kt:214)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.execute(AIAgentSubgraph.kt:0)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute$suspendImpl(AIAgentGraphStrategy.kt:77)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute(AIAgentGraphStrategy.kt:0)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute(AIAgentGraphStrategy.kt:43)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invokeSuspend(AIAgentRunSessionImpl.kt:88)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invoke(AIAgentRunSessionImpl.kt:8)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invoke(AIAgentRunSessionImpl.kt:2)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl.withPreparedPipeline(AIAgentRunSessionImpl.kt:153)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl.run(AIAgentRunSessionImpl.kt:67)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentRunSession.run$default(AIAgentRunSession.kt:57)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentBase.run$suspendImpl(AIAgentBase.kt:74)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentBase.run(AIAgentBase.kt:0)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgent.run$default(AIAgent.kt:41)
+12-26 19:25:35.125  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invokeSuspend(NanoScenarios.kt:204)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invoke(NanoScenarios.kt:8)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invoke(NanoScenarios.kt:2)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenariosKt.realAiCoreCall(NanoScenarios.kt:600)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenariosKt.access$realAiCoreCall(NanoScenarios.kt:1)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invokeSuspend(NanoScenarios.kt:202)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invoke(NanoScenarios.kt:8)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invoke(NanoScenarios.kt:4)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios.run(NanoScenarios.kt:513)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.E2eViewModel$runAll$1.invokeSuspend(MainActivity.kt:77)
+12-26 19:25:35.126  8641  8641 W System.err: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-26 19:25:35.126  8641  8641 W System.err: 	at kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:375)
+12-26 19:25:35.126  8641  8641 W System.err: 	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)
+12-26 19:25:35.126  8641  8641 W System.err: 	at kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)
+12-26 19:25:35.126  8641  8641 W System.err: 	at kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)
+12-26 19:25:35.126  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)
+12-26 19:25:35.126  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt.launch(dex-id-bea1444a8a8d8b04ec6a2e9f0d04048307ba477d-21593:1)
+12-26 19:25:35.126  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)
+12-26 19:25:35.126  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt.launch$default(dex-id-bea1444a8a8d8b04ec6a2e9f0d04048307ba477d-21594:1)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.E2eViewModel.runAll(MainActivity.kt:72)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.MainActivity$onCreate$1$1$1$1$1.invoke(MainActivity.kt:130)
+12-26 19:25:35.126  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.MainActivity$onCreate$1$1$1$1$1.invoke(MainActivity.kt:130)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+12-26 19:25:35.126  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.126  8641  8641 W System.err: 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:479)
+12-26 19:25:35.126  8641  8641 W System.err: 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1992)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.app.Activity.dispatchTouchEvent(Activity.java:4664)
+12-26 19:25:35.126  8641  8641 W System.err: 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:437)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.View.dispatchPointerEvent(View.java:16780)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:8337)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:8094)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7488)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7545)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7511)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7677)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7519)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7734)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7492)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7545)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7511)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7519)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7492)
+12-26 19:25:35.126  8641  8641 W System.err: 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10791)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10707)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10668)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10959)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:302)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.os.MessageQueue.nativePollOnce(Native Method)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.os.MessageQueue.next(MessageQueue.java:353)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.os.Looper.loopOnce(Looper.java:209)
+12-26 19:25:35.127  8641  8641 W System.err: 	... 5 more
+12-26 19:25:35.127  8641  8641 W System.err: [main] ERROR ai.koog.agents.core.agent.GraphAIAgent - (agent id: 1d7bfe7d-9ccf-4bb9-8b29-cdb34b2ae2b2) Agent report a problem: Error from client: GeminiNanoLLMClient
+12-26 19:25:35.127  8641  8641 W System.err: Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.127  8641  8641 W System.err: ai.koog.prompt.executor.clients.LLMClientException: Error from client: GeminiNanoLLMClient
+12-26 19:25:35.127  8641  8641 W System.err: Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.toClientException(GeminiNanoLLMClient.kt:279)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.execute(GeminiNanoLLMClient.kt:314)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient$execute$1.invokeSuspend(GeminiNanoLLMClient.kt:15)
+12-26 19:25:35.127  8641  8641 W System.err: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-26 19:25:35.127  8641  8641 W System.err: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:98)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.os.Handler.handleCallback(Handler.java:1001)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:105)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.os.Looper.loopOnce(Looper.java:268)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.os.Looper.loop(Looper.java:384)
+12-26 19:25:35.127  8641  8641 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8936)
+12-26 19:25:35.127  8641  8641 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 19:25:35.127  8641  8641 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-26 19:25:35.127  8641  8641 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:907)
+12-26 19:25:35.127  8641  8641 W System.err: Caused by: com.google.mlkit.genai.common.GenAiException: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.127  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzb(com.google.mlkit:genai-prompt@@1.0.0:3)
+12-26 19:25:35.127  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzu(com.google.mlkit:genai-prompt@@1.0.0:2)
+12-26 19:25:35.127  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzt(com.google.mlkit:genai-prompt@@1.0.0:4)
+12-26 19:25:35.127  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbck.zzS(com.google.mlkit:genai-prompt@@1.0.0:1)
+12-26 19:25:35.127  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzaem.zzC(com.google.mlkit:genai-prompt@@1.0.0:24)
+12-26 19:25:35.127  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzaem.generateContent(com.google.mlkit:genai-prompt@@1.0.0:2)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.MlKitGeminiNanoModel.generateContent(GeminiNanoModel.kt:57)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.execute(GeminiNanoLLMClient.kt:144)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.prompt.executor.llms.MultiLLMPromptExecutor.execute$suspendImpl(MultiLLMPromptExecutor.kt:191)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.prompt.executor.llms.MultiLLMPromptExecutor.execute(MultiLLMPromptExecutor.kt:0)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.agents.core.feature.ContextualPromptExecutor.execute(ContextualPromptExecutor.kt:70)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.prompt.processor.PromptExecutorExtensionKt.executeProcessed(PromptExecutorExtension.kt:30)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMReadSessionCommon.execute(AIAgentLLMReadSessionCommon.kt:87)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMReadSessionCommon.requestLLM(AIAgentLLMReadSessionCommon.kt:103)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMWriteSessionCommon.requestLLM(AIAgentLLMWriteSessionCommon.kt:182)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invokeSuspend(AIAgentNodes.kt:104)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invoke(AIAgentNodes.kt:8)
+12-26 19:25:35.127  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invoke(AIAgentNodes.kt:4)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invokeSuspend(AIAgentLLMContextCommon.kt:194)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invoke(AIAgentLLMContextCommon.kt:8)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invoke(AIAgentLLMContextCommon.kt:2)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.lock.RWLock.withWriteLock(RWLock.kt:80)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon.writeSession$suspendImpl(AIAgentLLMContextCommon.kt:179)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon.writeSession(AIAgentLLMContextCommon.kt:0)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invokeSuspend(AIAgentNodes.kt:100)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invoke(AIAgentNodes.kt:11)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invoke(AIAgentNodes.kt:6)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.SimpleAIAgentNodeImpl.execute$suspendImpl(AIAgentNode.kt:197)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.SimpleAIAgentNodeImpl.execute(AIAgentNode.kt:0)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentNodeBase.executeUnsafe(AIAgentNode.kt:134)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.executeWithInnerContext(AIAgentSubgraph.kt:303)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.execute$suspendImpl(AIAgentSubgraph.kt:214)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.execute(AIAgentSubgraph.kt:0)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute$suspendImpl(AIAgentGraphStrategy.kt:77)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute(AIAgentGraphStrategy.kt:0)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute(AIAgentGraphStrategy.kt:43)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invokeSuspend(AIAgentRunSessionImpl.kt:88)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invoke(AIAgentRunSessionImpl.kt:8)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invoke(AIAgentRunSessionImpl.kt:2)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl.withPreparedPipeline(AIAgentRunSessionImpl.kt:153)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl.run(AIAgentRunSessionImpl.kt:67)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentRunSession.run$default(AIAgentRunSession.kt:57)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentBase.run$suspendImpl(AIAgentBase.kt:74)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentBase.run(AIAgentBase.kt:0)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgent.run$default(AIAgent.kt:41)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invokeSuspend(NanoScenarios.kt:204)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invoke(NanoScenarios.kt:8)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invoke(NanoScenarios.kt:2)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenariosKt.realAiCoreCall(NanoScenarios.kt:600)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenariosKt.access$realAiCoreCall(NanoScenarios.kt:1)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invokeSuspend(NanoScenarios.kt:202)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invoke(NanoScenarios.kt:8)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invoke(NanoScenarios.kt:4)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios.run(NanoScenarios.kt:513)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.E2eViewModel$runAll$1.invokeSuspend(MainActivity.kt:77)
+12-26 19:25:35.128  8641  8641 W System.err: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-26 19:25:35.128  8641  8641 W System.err: 	at kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:375)
+12-26 19:25:35.128  8641  8641 W System.err: 	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)
+12-26 19:25:35.128  8641  8641 W System.err: 	at kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)
+12-26 19:25:35.128  8641  8641 W System.err: 	at kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)
+12-26 19:25:35.128  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)
+12-26 19:25:35.128  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt.launch(dex-id-bea1444a8a8d8b04ec6a2e9f0d04048307ba477d-21593:1)
+12-26 19:25:35.128  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)
+12-26 19:25:35.128  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt.launch$default(dex-id-bea1444a8a8d8b04ec6a2e9f0d04048307ba477d-21594:1)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.E2eViewModel.runAll(MainActivity.kt:72)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.MainActivity$onCreate$1$1$1$1$1.invoke(MainActivity.kt:130)
+12-26 19:25:35.128  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.MainActivity$onCreate$1$1$1$1$1.invoke(MainActivity.kt:130)
+12-26 19:25:35.128  8641  8641 W System.err: 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+12-26 19:25:35.128  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+12-26 19:25:35.128  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.128  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.128  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.128  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+12-26 19:25:35.128  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+12-26 19:25:35.128  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+12-26 19:25:35.128  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+12-26 19:25:35.129  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+12-26 19:25:35.129  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.129  8641  8641 W System.err: 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:479)
+12-26 19:25:35.129  8641  8641 W System.err: 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1992)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.app.Activity.dispatchTouchEvent(Activity.java:4664)
+12-26 19:25:35.129  8641  8641 W System.err: 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:437)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.View.dispatchPointerEvent(View.java:16780)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:8337)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:8094)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7488)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7545)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7511)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7677)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7519)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7734)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7492)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7545)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7511)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7519)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7492)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10791)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10707)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10668)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10959)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:302)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.os.MessageQueue.nativePollOnce(Native Method)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.os.MessageQueue.next(MessageQueue.java:353)
+12-26 19:25:35.129  8641  8641 W System.err: 	at android.os.Looper.loopOnce(Looper.java:209)
+12-26 19:25:35.129  8641  8641 W System.err: 	... 5 more
+12-26 19:25:35.129  8641  8641 W System.err: [main] ERROR ai.koog.agents.core.agent.GraphAIAgent - Execution exception reported by server!
+12-26 19:25:35.129  8641  8641 W System.err: ai.koog.prompt.executor.clients.LLMClientException: Error from client: GeminiNanoLLMClient
+12-26 19:25:35.129  8641  8641 W System.err: Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.129  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.toClientException(GeminiNanoLLMClient.kt:279)
+12-26 19:25:35.129  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.execute(GeminiNanoLLMClient.kt:314)
+12-26 19:25:35.129  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient$execute$1.invokeSuspend(GeminiNanoLLMClient.kt:15)
+12-26 19:25:35.130  8641  8641 W System.err: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-26 19:25:35.130  8641  8641 W System.err: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:98)
+12-26 19:25:35.130  8641  8641 W System.err: 	at android.os.Handler.handleCallback(Handler.java:1001)
+12-26 19:25:35.130  8641  8641 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:105)
+12-26 19:25:35.130  8641  8641 W System.err: 	at android.os.Looper.loopOnce(Looper.java:268)
+12-26 19:25:35.130  8641  8641 W System.err: 	at android.os.Looper.loop(Looper.java:384)
+12-26 19:25:35.130  8641  8641 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8936)
+12-26 19:25:35.130  8641  8641 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 19:25:35.130  8641  8641 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-26 19:25:35.130  8641  8641 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:907)
+12-26 19:25:35.130  8641  8641 W System.err: Caused by: com.google.mlkit.genai.common.GenAiException: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.130  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzb(com.google.mlkit:genai-prompt@@1.0.0:3)
+12-26 19:25:35.130  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzu(com.google.mlkit:genai-prompt@@1.0.0:2)
+12-26 19:25:35.130  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbcd.zzt(com.google.mlkit:genai-prompt@@1.0.0:4)
+12-26 19:25:35.130  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzbck.zzS(com.google.mlkit:genai-prompt@@1.0.0:1)
+12-26 19:25:35.130  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzaem.zzC(com.google.mlkit:genai-prompt@@1.0.0:24)
+12-26 19:25:35.130  8641  8641 W System.err: 	at com.google.android.gms.internal.mlkit_genai_prompt.zzaem.generateContent(com.google.mlkit:genai-prompt@@1.0.0:2)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.MlKitGeminiNanoModel.generateContent(GeminiNanoModel.kt:57)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClient.execute(GeminiNanoLLMClient.kt:144)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.prompt.executor.llms.MultiLLMPromptExecutor.execute$suspendImpl(MultiLLMPromptExecutor.kt:191)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.prompt.executor.llms.MultiLLMPromptExecutor.execute(MultiLLMPromptExecutor.kt:0)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.feature.ContextualPromptExecutor.execute(ContextualPromptExecutor.kt:70)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.prompt.processor.PromptExecutorExtensionKt.executeProcessed(PromptExecutorExtension.kt:30)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMReadSessionCommon.execute(AIAgentLLMReadSessionCommon.kt:87)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMReadSessionCommon.requestLLM(AIAgentLLMReadSessionCommon.kt:103)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentLLMWriteSessionCommon.requestLLM(AIAgentLLMWriteSessionCommon.kt:182)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invokeSuspend(AIAgentNodes.kt:104)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invoke(AIAgentNodes.kt:8)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1$1.invoke(AIAgentNodes.kt:4)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invokeSuspend(AIAgentLLMContextCommon.kt:194)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invoke(AIAgentLLMContextCommon.kt:8)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon$writeSession$2.invoke(AIAgentLLMContextCommon.kt:2)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.lock.RWLock.withWriteLock(RWLock.kt:80)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon.writeSession$suspendImpl(AIAgentLLMContextCommon.kt:179)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.context.AIAgentLLMContextCommon.writeSession(AIAgentLLMContextCommon.kt:0)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invokeSuspend(AIAgentNodes.kt:100)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invoke(AIAgentNodes.kt:11)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.dsl.extension.AIAgentNodesKt$nodeLLMRequest$1.invoke(AIAgentNodes.kt:6)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.SimpleAIAgentNodeImpl.execute$suspendImpl(AIAgentNode.kt:197)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.SimpleAIAgentNodeImpl.execute(AIAgentNode.kt:0)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentNodeBase.executeUnsafe(AIAgentNode.kt:134)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.executeWithInnerContext(AIAgentSubgraph.kt:303)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.execute$suspendImpl(AIAgentSubgraph.kt:214)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentSubgraphBase.execute(AIAgentSubgraph.kt:0)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute$suspendImpl(AIAgentGraphStrategy.kt:77)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute(AIAgentGraphStrategy.kt:0)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.entity.AIAgentGraphStrategyBase.execute(AIAgentGraphStrategy.kt:43)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invokeSuspend(AIAgentRunSessionImpl.kt:88)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invoke(AIAgentRunSessionImpl.kt:8)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl$run$runResult$1.invoke(AIAgentRunSessionImpl.kt:2)
+12-26 19:25:35.130  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl.withPreparedPipeline(AIAgentRunSessionImpl.kt:153)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentRunSessionImpl.run(AIAgentRunSessionImpl.kt:67)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.agents.core.agent.session.AIAgentRunSession.run$default(AIAgentRunSession.kt:57)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentBase.run$suspendImpl(AIAgentBase.kt:74)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgentBase.run(AIAgentBase.kt:0)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.agents.core.agent.AIAgent.run$default(AIAgent.kt:41)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invokeSuspend(NanoScenarios.kt:204)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invoke(NanoScenarios.kt:8)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4$1.invoke(NanoScenarios.kt:2)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenariosKt.realAiCoreCall(NanoScenarios.kt:600)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenariosKt.access$realAiCoreCall(NanoScenarios.kt:1)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invokeSuspend(NanoScenarios.kt:202)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invoke(NanoScenarios.kt:8)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios$all$4.invoke(NanoScenarios.kt:4)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.NanoScenarios.run(NanoScenarios.kt:513)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.E2eViewModel$runAll$1.invokeSuspend(MainActivity.kt:77)
+12-26 19:25:35.131  8641  8641 W System.err: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-26 19:25:35.131  8641  8641 W System.err: 	at kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:375)
+12-26 19:25:35.131  8641  8641 W System.err: 	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)
+12-26 19:25:35.131  8641  8641 W System.err: 	at kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)
+12-26 19:25:35.131  8641  8641 W System.err: 	at kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)
+12-26 19:25:35.131  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)
+12-26 19:25:35.131  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt.launch(dex-id-bea1444a8a8d8b04ec6a2e9f0d04048307ba477d-21593:1)
+12-26 19:25:35.131  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)
+12-26 19:25:35.131  8641  8641 W System.err: 	at kotlinx.coroutines.BuildersKt.launch$default(dex-id-bea1444a8a8d8b04ec6a2e9f0d04048307ba477d-21594:1)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.E2eViewModel.runAll(MainActivity.kt:72)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.MainActivity$onCreate$1$1$1$1$1.invoke(MainActivity.kt:130)
+12-26 19:25:35.131  8641  8641 W System.err: 	at ai.koog.e2e.gemininano.MainActivity$onCreate$1$1$1$1$1.invoke(MainActivity.kt:130)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+12-26 19:25:35.131  8641  8641 W System.err: 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3128)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-26 19:25:35.131  8641  8641 W System.err: 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:479)
+12-26 19:25:35.131  8641  8641 W System.err: 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1992)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.app.Activity.dispatchTouchEvent(Activity.java:4664)
+12-26 19:25:35.131  8641  8641 W System.err: 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:437)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.View.dispatchPointerEvent(View.java:16780)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:8337)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:8094)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7488)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7545)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7511)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7677)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7519)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7734)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7492)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7545)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7511)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7519)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7492)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10791)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10707)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10668)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10959)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:302)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.os.MessageQueue.nativePollOnce(Native Method)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.os.MessageQueue.next(MessageQueue.java:353)
+12-26 19:25:35.131  8641  8641 W System.err: 	at android.os.Looper.loopOnce(Looper.java:209)
+12-26 19:25:35.131  8641  8641 W System.err: 	... 5 more
+12-26 19:25:35.132  8641  8641 I KoogNanoE2E: [PASS] I4 AIAgent with MultiLLMPromptExecutor on Nano Full | real AICore call → error path | 70 ms | Nano Full = Unavailable; error surfaced as LLMClientException with ML Kit cause: ⏎ LLMClientException: Error from client: GeminiNanoLLMClient / Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low. ⏎   caused by GenAiException[errorCode=-101 AICORE_INCOMPATIBLE, aiCoreErrorCode=0, retryDelay=PT0S]: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.147  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.155  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.172  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.175  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.178  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.180  8641  8641 I KoogNanoE2E: [PASS] R1 warmup() | real AICore call → error path | 47 ms | Nano Full = Unavailable; error surfaced as LLMClientException with ML Kit cause: ⏎ LLMClientException: Error from client: GeminiNanoLLMClient / Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low. ⏎   caused by GenAiException[errorCode=-101 AICORE_INCOMPATIBLE, aiCoreErrorCode=0, retryDelay=PT0S]: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.180  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.184  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.189  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.193  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.195  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.197  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.200  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.202  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.204  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.207  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.209  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.211  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.214  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.216  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.220  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.223  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.225  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.228  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.230  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.232  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.236  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.238  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.240  8641  8641 I KoogNanoE2E: [PASS] R2 execute() | real AICore call → error path | 60 ms | Nano Full = Unavailable; error surfaced as LLMClientException with ML Kit cause: ⏎ LLMClientException: Error from client: GeminiNanoLLMClient / Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low. ⏎   caused by GenAiException[errorCode=-101 AICORE_INCOMPATIBLE, aiCoreErrorCode=0, retryDelay=PT0S]: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.241  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.243  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.245  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.249  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.257  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.266  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.268  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.271  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.274  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.279  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.283  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.284  8641  8641 I KoogNanoE2E: [PASS] R3 executeStreaming() | real AICore call → error path | 44 ms | Nano Full = Unavailable; error surfaced as LLMClientException with ML Kit cause: ⏎ LLMClientException: Error from client: GeminiNanoLLMClient / Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low. ⏎   caused by GenAiException[errorCode=-101 AICORE_INCOMPATIBLE, aiCoreErrorCode=0, retryDelay=PT0S]: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.290  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.292  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.297  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.300  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.308  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.310  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.315  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.317  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.320  8641  8641 I KoogNanoE2E: [PASS] R4 executeMultipleChoices(numberOfChoices = 2) | real AICore call → error path | 35 ms | Nano Full = Unavailable; error surfaced as LLMClientException with ML Kit cause: ⏎ LLMClientException: Error from client: GeminiNanoLLMClient / Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low. ⏎   caused by GenAiException[errorCode=-101 AICORE_INCOMPATIBLE, aiCoreErrorCode=0, retryDelay=PT0S]: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.322  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.327  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.332  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.335  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.341  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.349  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.356  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.359  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.362  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.364  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.368  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.375  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.381  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.385  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.387  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.391  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.392  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.394  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.396  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.397  8641  8641 I KoogNanoE2E: [PASS] R5 All params + enableThinking reach AICore | real AICore call → error path | 77 ms | Request built by ML Kit with temperature=0.2, maxTokens=256, topK=10, topP=0.9, seed=42, enableThinking=true. ⏎ Nano Full = Unavailable; error surfaced as LLMClientException with ML Kit cause: ⏎ LLMClientException: Error from client: GeminiNanoLLMClient / Gemini Nano request failed with ML Kit error code -101: [ErrorCode -101] AICore is either not installed or the installed version is too low. ⏎   caused by GenAiException[errorCode=-101 AICORE_INCOMPATIBLE, aiCoreErrorCode=0, retryDelay=PT0S]: [ErrorCode -101] AICore is either not installed or the installed version is too low.
+12-26 19:25:35.400  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.406  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.414  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.423  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.425  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.427  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.432  8641  8641 I KoogNanoE2E: [PASS] R6 download() mirrors AICore; re-check availability after Completed | real AICore call | 34 ms | availability before=Unavailable → download() emitted [Completed] → availability after=Unavailable ⏎ ML Kit reports Completed while the model stays Unavailable → callers must re-check (see KDoc).
+12-26 19:25:35.433  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.438  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.445  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.451  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.458  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.467  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.480  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.484  8641  8641 I KoogNanoE2E: [PASS] C1 Raw ML Kit status + generateContent match the client | raw ML Kit, no Koog | 51 ms | raw checkStatus()=0 (UNAVAILABLE) vs client Unavailable ⏎ raw generateContent → GenAiException[errorCode=-101 AICORE_INCOMPATIBLE, aiCoreErrorCode=0, retryDelay=PT0S]: [ErrorCode -101] AICore is either not installed or the installed version is too low. ⏎ client execute → cause errorCode=-101
+12-26 19:25:35.486  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.494  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.499  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.504  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.514  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.517  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.526  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.529  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.533  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.536  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.539  8641  8641 I KoogNanoE2E: [PASS] C2 Raw ML Kit download() matches the client's statuses | raw ML Kit, no Koog | 54 ms | raw ML Kit download() → [DownloadCompleted] ⏎ client download() → [Completed] ⏎ Status after download: UNAVAILABLE
+12-26 19:25:35.540  8641  8641 I KoogNanoE2E: [BLOCKED] H1 Generation returns text, finish reason, usage | happy path | 0 ms | Needs Gemini Nano = Available; this device reports Unavailable. Run on an AICore device (e.g. Pixel 9+ / Galaxy S25+).
+12-26 19:25:35.540  8641  8641 I KoogNanoE2E: [BLOCKED] H2 Streaming emits text deltas then End | happy path | 1 ms | Needs Gemini Nano = Available; this device reports Unavailable. Run on an AICore device (e.g. Pixel 9+ / Galaxy S25+).
+12-26 19:25:35.541  8641  8641 I KoogNanoE2E: [BLOCKED] H3 Multiple candidates (numberOfChoices = 3) | happy path | 0 ms | Needs Gemini Nano = Available; this device reports Unavailable. Run on an AICore device (e.g. Pixel 9+ / Galaxy S25+).
+12-26 19:25:35.541  8641  8641 I KoogNanoE2E: [BLOCKED] H4 Thinking mode returns MessagePart.Reasoning | happy path | 0 ms | Needs Gemini Nano = Available; this device reports Unavailable. Run on an AICore device (e.g. Pixel 9+ / Galaxy S25+).
+12-26 19:25:35.541  8641  8641 I KoogNanoE2E: [BLOCKED] H5 Download progress Started → Progress → Completed | happy path | 0 ms | Needs Gemini Nano in Downloadable/Downloading state; this device reports Unavailable.
+12-26 19:25:35.541  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.543  8641  8641 I KoogNanoE2E: [PASS] V1 Tools are rejected (execute + streaming) | fail-fast before AICore | 2 ms | IllegalArgumentException: Tools are not supported by Gemini Nano client (in 200 µs) ⏎ IllegalArgumentException: Tools are not supported by Gemini Nano client (in 1436 µs)
+12-26 19:25:35.544  8641  8641 I KoogNanoE2E: [PASS] V2 Model from another provider is rejected | fail-fast before AICore | 1 ms | IllegalArgumentException: Model gemini-nano-full is not a Gemini Nano model (provider: openai) (in 294 µs)
+12-26 19:25:35.545  8641  8641 I KoogNanoE2E: [PASS] V3 Image attachment is rejected | fail-fast before AICore | 0 ms | UnsupportedOperationException: Attachments are not supported by Gemini Nano client (in 85 µs)
+12-26 19:25:35.545  8641  8641 I KoogNanoE2E: [PASS] V4 Tool call in history is rejected | fail-fast before AICore | 1 ms | UnsupportedOperationException: Tool calls are not supported by Gemini Nano client (in 118 µs)
+12-26 19:25:35.546  8641  8641 I KoogNanoE2E: [PASS] V5 Structured output (schema) is rejected | fail-fast before AICore | 0 ms | UnsupportedOperationException: Structured output (LLMParams.schema) is not supported by Gemini Nano client (in 192 µs)
+12-26 19:25:35.546  8641  8641 I KoogNanoE2E: [PASS] V6 System-only prompt is rejected | fail-fast before AICore | 0 ms | IllegalArgumentException: Prompt must contain at least one user or assistant text message (in 98 µs)
+12-26 19:25:35.547  8641  8641 I KoogNanoE2E: [PASS] V7 Mistyped param names its key | fail-fast before AICore | 0 ms | IllegalArgumentException: additionalProperties['topK'] must be an Int, but was "high" ⏎   caused by NumberFormatException: Unexpected JSON token at offset 0: Unexpected symbol 'h' in numeric literal at path: $ / JSON input: high (in 325 µs)
+12-26 19:25:35.548  8641  8641 I KoogNanoE2E: [PASS] V8 Out-of-range topP rejected by ML Kit builder | fail-fast before AICore | 0 ms | IllegalArgumentException: topP must be between 0 and 1 (in 206 µs)
+12-26 19:25:35.548  8641  8641 I KoogNanoE2E: [PASS] V9 numberOfChoices = 9 rejected by ML Kit builder | fail-fast before AICore | 0 ms | IllegalArgumentException: candidateCount must be between 1 and 8 (in 164 µs)
+12-26 19:25:35.548  8641  8641 I KoogNanoE2E: [PASS] V10 Multiple choices need the capability | fail-fast before AICore | 0 ms | IllegalArgumentException: Model gemini-nano-full does not support multiple choices (in 51 µs)
+12-26 19:25:35.549  8641  8641 I KoogNanoE2E: [PASS] V11 moderate() is unsupported | fail-fast before AICore | 0 ms | UnsupportedOperationException: Moderation is not supported by Gemini Nano client (in 30 µs)
+12-26 19:25:35.549  8641  8641 I KoogNanoE2E: [PASS] L1 addCustomModel overrides by id, rejects unknown ids | lifecycle | 1 ms | unknown id: IllegalArgumentException: Unknown Gemini Nano model id 'gemini-nano-xl'. Supported ids: gemini-nano-full, gemini-nano-fast, gemini-nano-full-preview, gemini-nano-fast-preview (in 87 µs) ⏎ override gemini-nano-fast → contextLength=2048; restored → 4000
+12-26 19:25:35.549  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.551  8641  8641 I KoogNanoE2E: [PASS] L2 close() is idempotent; use after close fails | fail-fast before AICore | 1 ms | checkAvailability() created the ML Kit model (→ Unavailable); close() twice without error; then: ⏎ IllegalStateException: GeminiNanoLLMClient is closed (in 93 µs)
+12-26 19:25:35.551  8641  8641 I KoogNanoE2E: === Summary: PASS=25 FAIL=0 BLOCKED=5 of 30 ===
+12-26 19:25:35.560  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.564  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.568  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.577  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.584  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.588  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.594  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.599  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.605  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.607  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.610  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.613  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.618  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.620  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.624  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.626  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.628  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.632  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.637  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.639  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.642  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.645  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.647  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.649  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.652  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.655  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.657  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.660  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.662  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.664  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.670  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.673  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.676  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.679  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.681  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.684  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.687  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.690  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.692  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.694  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.697  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.700  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.703  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.705  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.708  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.710  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.713  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.716  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.720  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.722  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.727  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.729  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.733  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.735  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.738  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.740  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.743  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.747  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.749  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.752  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.756  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.759  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.761  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.764  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.767  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.770  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.772  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.775  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.779  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.781  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.785  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.788  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.791  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.793  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.795  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.798  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.801  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.803  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.806  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.808  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.811  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.813  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.816  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.819  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.823  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.825  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.830  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.834  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.837  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.839  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.842  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.846  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.850  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.852  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.857  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.859  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.862  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.865  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.868  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.870  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.874  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.876  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.879  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.881  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.886  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.888  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.891  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.896  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.899  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.901  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.906  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.910  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.913  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.916  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.920  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.922  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.926  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.928  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.931  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.933  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.936  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.939  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.942  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.945  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.947  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.950  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.953  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.956  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.962  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.964  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.968  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.971  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.973  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.976  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.978  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.980  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.984  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.987  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.989  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.990  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.992  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.994  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:35.996  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:35.998  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.000  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.001  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.003  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.005  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.007  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.008  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.011  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.013  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.015  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.016  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.018  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.020  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.022  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.023  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.025  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.027  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.029  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.031  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.032  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.034  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.036  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.038  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.040  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.041  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.043  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.045  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.047  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.049  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.050  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.052  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.054  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.056  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.058  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.059  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.061  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.063  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.065  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.067  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.069  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.070  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.072  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.074  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.076  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.078  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.080  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.081  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.083  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.085  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.087  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.088  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.090  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.092  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.094  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.096  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.097  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.099  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.101  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.103  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.104  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.106  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.108  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.110  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.111  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.113  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.115  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.117  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.119  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.121  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.122  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.124  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.126  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.128  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.130  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.132  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.133  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.135  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.137  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.139  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.141  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.142  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.144  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.146  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.147  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.149  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.151  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.153  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.155  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.156  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.158  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.160  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.162  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.163  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.165  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.167  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.169  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.171  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.173  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.175  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.177  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.179  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.181  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.183  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.185  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.187  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.189  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.191  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.193  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.195  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.197  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.198  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.200  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.202  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.204  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.206  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.207  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.209  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.211  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.213  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-26 19:25:36.214  8641  8662 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-26 19:25:36.216  8641  8662 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...

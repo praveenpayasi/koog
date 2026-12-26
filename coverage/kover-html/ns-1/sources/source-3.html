@@ -1,0 +1,408 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>prompt-executor-gemini-nano-client Coverage Report > GeminiNanoClientConfig</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope: prompt-executor-gemini-nano-client<span class="separator">|</span>    <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">ai.koog.prompt.executor.clients.gemininano</a>
+</div>
+
+<h1>Coverage Summary for Class: GeminiNanoClientConfig (ai.koog.prompt.executor.clients.gemininano)</h1>
+
+<table class="coverageStats">
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Class, %
+</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Branch, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+<th class="coverageStat 
+">
+  Instruction, %
+</th>
+</tr>
+<tr>
+  <td class="name">GeminiNanoClientConfig</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+    <td class="coverageStat"/>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (3/3)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (15/15)
+  </span>
+</td>
+</tr>
+
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package ai.koog.prompt.executor.clients.gemininano
+&nbsp;
+&nbsp;import ai.koog.agents.core.tools.ToolDescriptor
+&nbsp;import ai.koog.prompt.Prompt
+&nbsp;import ai.koog.prompt.dsl.ModerationResult
+&nbsp;import ai.koog.prompt.executor.clients.LLMClient
+&nbsp;import ai.koog.prompt.executor.clients.LLMClientException
+&nbsp;import ai.koog.prompt.llm.LLMCapability
+&nbsp;import ai.koog.prompt.llm.LLMProvider
+&nbsp;import ai.koog.prompt.llm.LLModel
+&nbsp;import ai.koog.prompt.message.LLMChoice
+&nbsp;import ai.koog.prompt.message.Message
+&nbsp;import ai.koog.prompt.streaming.StreamFrame
+&nbsp;import ai.koog.prompt.streaming.buildStreamFrameFlow
+&nbsp;import ai.koog.prompt.streaming.requireEndFrame
+&nbsp;import ai.koog.utils.time.KoogClock
+&nbsp;import com.google.mlkit.genai.common.DownloadStatus
+&nbsp;import com.google.mlkit.genai.common.GenAiException
+&nbsp;import com.google.mlkit.genai.prompt.Generation
+&nbsp;import com.google.mlkit.genai.prompt.ModelConfig
+&nbsp;import com.google.mlkit.genai.prompt.generationConfig
+&nbsp;import kotlinx.coroutines.CancellationException
+&nbsp;import kotlinx.coroutines.flow.Flow
+&nbsp;import kotlinx.coroutines.flow.catch
+&nbsp;import kotlinx.coroutines.flow.flow
+&nbsp;import java.util.concurrent.ConcurrentHashMap
+&nbsp;import java.util.concurrent.atomic.AtomicBoolean
+&nbsp;import kotlin.time.ExperimentalTime
+&nbsp;
+&nbsp;/**
+&nbsp; * Configuration for [GeminiNanoLLMClient].
+&nbsp; *
+&nbsp; * @property defaultModel The [LLModel] used by [GeminiNanoLLMClient.checkAvailability],
+&nbsp; *   [GeminiNanoLLMClient.download] and [GeminiNanoLLMClient.warmup] when no model is passed.
+&nbsp; *   Defaults to [GeminiNanoLLModels.Full].
+&nbsp; * @property clock Clock instance used for response timestamp metadata.
+&nbsp; */
+&nbsp;public data class GeminiNanoClientConfig(
+<b class="fc">&nbsp;    val defaultModel: LLModel = GeminiNanoLLModels.Full,</b>
+<b class="fc">&nbsp;    @OptIn(ExperimentalTime::class)</b>
+<b class="fc">&nbsp;    val clock: KoogClock = KoogClock.System,</b>
+&nbsp;)
+&nbsp;
+&nbsp;/**
+&nbsp; * [LLMClient] that runs Gemini Nano on-device through Android AICore, using the
+&nbsp; * [ML Kit GenAI Prompt API](https://developers.google.com/ml-kit/genai/prompt/android).
+&nbsp; *
+&nbsp; * No model file is bundled or managed by the app: AICore owns the model, so before running inference
+&nbsp; * check [checkAvailability] and, if needed, trigger [download].
+&nbsp; *
+&nbsp; * Supported: text prompts (system, user and assistant history), streaming, multiple choices
+&nbsp; * (up to 8 candidates), temperature, max output tokens, and `topK`, `topP`, `seed`, `enableThinking`
+&nbsp; * passed via [ai.koog.prompt.params.LLMParams.additionalProperties] (see [GeminiNanoParamKeys]).
+&nbsp; *
+&nbsp; * Not supported yet: tools, attachments, structured output ([ai.koog.prompt.params.LLMParams.schema])
+&nbsp; * and moderation. Inference is only allowed while the app is in the foreground and is subject to a
+&nbsp; * per-app quota enforced by AICore.
+&nbsp; *
+&nbsp; * Errors reported by ML Kit (e.g. `BUSY`, `NOT_AVAILABLE`, `BACKGROUND_USE_BLOCKED`) are rethrown as
+&nbsp; * [LLMClientException] with the original [GenAiException] as the cause.
+&nbsp; *
+&nbsp; * @param config Client configuration.
+&nbsp; */
+&nbsp;public class GeminiNanoLLMClient internal constructor(
+&nbsp;    private val config: GeminiNanoClientConfig,
+&nbsp;    private val modelFactory: (ModelConfig) -&gt; GeminiNanoModel,
+&nbsp;) : LLMClient() {
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Creates a client backed by ML Kit&#39;s `Generation.getClient`.
+&nbsp;     *
+&nbsp;     * @param config Client configuration.
+&nbsp;     */
+&nbsp;    public constructor(config: GeminiNanoClientConfig = GeminiNanoClientConfig()) : this(
+&nbsp;        config = config,
+&nbsp;        modelFactory = { modelConfig -&gt;
+&nbsp;            MlKitGeminiNanoModel(Generation.getClient(generationConfig { this.modelConfig = modelConfig }))
+&nbsp;        },
+&nbsp;    )
+&nbsp;
+&nbsp;    private val nanoModels = ConcurrentHashMap&lt;String, GeminiNanoModel&gt;()
+&nbsp;
+&nbsp;    private val closed = AtomicBoolean(false)
+&nbsp;
+&nbsp;    @OptIn(ExperimentalTime::class)
+&nbsp;    private val clock: KoogClock get() = config.clock
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Returns whether [model] can be used on this device right now.
+&nbsp;     *
+&nbsp;     * [GeminiNanoAvailability.Unavailable] may be temporary (e.g. right after boot, before AICore fetched its
+&nbsp;     * configuration), so callers should fall back gracefully and check again later.
+&nbsp;     *
+&nbsp;     * @throws LLMClientException if AICore reports an error.
+&nbsp;     */
+&nbsp;    public suspend fun checkAvailability(model: LLModel = config.defaultModel): GeminiNanoAvailability {
+&nbsp;        val nano = modelFor(model)
+&nbsp;        return GeminiNanoAvailability.fromFeatureStatus(wrapErrors { nano.checkStatus() })
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Returns a cold flow that starts (or resumes) the download of [model] by AICore when collected,
+&nbsp;     * and reports its progress.
+&nbsp;     *
+&nbsp;     * Only needed when [checkAvailability] returns [GeminiNanoAvailability.Downloadable] or
+&nbsp;     * [GeminiNanoAvailability.Downloading].
+&nbsp;     *
+&nbsp;     * The flow throws [LLMClientException] (with ML Kit&#39;s [GenAiException] as the cause) if the download fails.
+&nbsp;     * ML Kit can emit [GeminiNanoDownloadStatus.Completed] even when the model stays unavailable, so call
+&nbsp;     * [checkAvailability] after the flow completes.
+&nbsp;     */
+&nbsp;    public fun download(model: LLModel = config.defaultModel): Flow&lt;GeminiNanoDownloadStatus&gt; = flow {
+&nbsp;        modelFor(model).download()
+&nbsp;            .catch { throw it.toClientException() }
+&nbsp;            .collect { status -&gt; emit(status.toGeminiNanoDownloadStatus()) }
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Loads [model] into memory ahead of the first request to reduce first-token latency.
+&nbsp;     *
+&nbsp;     * @throws LLMClientException if AICore reports an error.
+&nbsp;     */
+&nbsp;    public suspend fun warmup(model: LLModel = config.defaultModel) {
+&nbsp;        val nano = modelFor(model)
+&nbsp;        wrapErrors { nano.warmup() }
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Runs [prompt] on [model] and returns the first generated candidate.
+&nbsp;     *
+&nbsp;     * @throws IllegalArgumentException if [model] is not a Gemini Nano model, [tools] are passed,
+&nbsp;     *   or the prompt/params are invalid for ML Kit.
+&nbsp;     * @throws UnsupportedOperationException if the prompt uses features this client does not support.
+&nbsp;     * @throws LLMClientException if generation fails.
+&nbsp;     */
+&nbsp;    override suspend fun execute(
+&nbsp;        prompt: Prompt,
+&nbsp;        model: LLModel,
+&nbsp;        tools: List&lt;ToolDescriptor&gt;
+&nbsp;    ): Message.Assistant {
+&nbsp;        validate(model, tools)
+&nbsp;        val request = prompt.toGenerateContentRequest(numberOfChoices = null)
+&nbsp;        val nano = modelFor(model)
+&nbsp;        val response = wrapErrors { nano.generateContent(request) }
+&nbsp;        return response.toAssistantMessages(clock, model).firstOrNull()
+&nbsp;            ?: throw LLMClientException(clientName, &quot;Empty candidates in Gemini Nano response&quot;)
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Runs [prompt] on [model] and returns one [Message.Assistant] per candidate.
+&nbsp;     *
+&nbsp;     * The number of candidates is taken from [ai.koog.prompt.params.LLMParams.numberOfChoices] (1–8);
+&nbsp;     * ML Kit may return fewer because duplicate candidates are removed.
+&nbsp;     */
+&nbsp;    override suspend fun executeMultipleChoices(
+&nbsp;        prompt: Prompt,
+&nbsp;        model: LLModel,
+&nbsp;        tools: List&lt;ToolDescriptor&gt;
+&nbsp;    ): LLMChoice {
+&nbsp;        validate(model, tools)
+&nbsp;        require(model.supports(LLMCapability.MultipleChoices)) {
+&nbsp;            &quot;Model ${model.id} does not support multiple choices&quot;
+&nbsp;        }
+&nbsp;        val request = prompt.toGenerateContentRequest()
+&nbsp;        val nano = modelFor(model)
+&nbsp;        val response = wrapErrors { nano.generateContent(request) }
+&nbsp;        return response.toAssistantMessages(clock, model).ifEmpty {
+&nbsp;            throw LLMClientException(clientName, &quot;Empty candidates in Gemini Nano response&quot;)
+&nbsp;        }
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Streams the response for [prompt] from [model].
+&nbsp;     *
+&nbsp;     * Emits reasoning deltas (when thinking is enabled), text deltas and a final [StreamFrame.End]
+&nbsp;     * carrying the finish reason and token usage reported by ML Kit. If ML Kit completes the stream without
+&nbsp;     * reporting a finish reason, the flow fails with [ai.koog.prompt.streaming.IncompleteStreamException].
+&nbsp;     */
+&nbsp;    override fun executeStreaming(
+&nbsp;        prompt: Prompt,
+&nbsp;        model: LLModel,
+&nbsp;        tools: List&lt;ToolDescriptor&gt;
+&nbsp;    ): Flow&lt;StreamFrame&gt; = buildStreamFrameFlow {
+&nbsp;        validate(model, tools)
+&nbsp;        val request = prompt.toGenerateContentRequest(numberOfChoices = null)
+&nbsp;        val nano = modelFor(model)
+&nbsp;
+&nbsp;        var finishReason: Int? = null
+&nbsp;        var usage: GeminiNanoUsage? = null
+&nbsp;        nano.generateContentStream(request)
+&nbsp;            .catch { throw it.toClientException() }
+&nbsp;            .collect { chunk -&gt;
+&nbsp;                chunk.thoughts.forEach { thought -&gt;
+&nbsp;                    if (thought.isNotEmpty()) emitReasoningDelta(text = thought)
+&nbsp;                }
+&nbsp;                chunk.candidates.firstOrNull()?.let { candidate -&gt;
+&nbsp;                    if (candidate.text.isNotEmpty()) emitTextDelta(candidate.text)
+&nbsp;                    candidate.finishReason?.let { finishReason = it }
+&nbsp;                }
+&nbsp;                chunk.usage?.let { usage = it }
+&nbsp;            }
+&nbsp;        finishReason?.let { emitEnd(it.toFinishReason(), usage.toResponseMetaInfo(clock, model)) }
+&nbsp;    }.requireEndFrame()
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Not supported — content moderation is unavailable for Gemini Nano.
+&nbsp;     *
+&nbsp;     * @throws UnsupportedOperationException always.
+&nbsp;     */
+&nbsp;    override suspend fun moderate(prompt: Prompt, model: LLModel): ModerationResult {
+&nbsp;        throw UnsupportedOperationException(&quot;Moderation is not supported by Gemini Nano client&quot;)
+&nbsp;    }
+&nbsp;
+&nbsp;    /** Returns the built-in Gemini Nano model definitions, with any overrides registered via [GeminiNanoLLModels.addCustomModel]. */
+&nbsp;    override suspend fun models(): List&lt;LLModel&gt; = GeminiNanoLLModels.models
+&nbsp;
+&nbsp;    /** Returns [GeminiNanoLLMProvider] as the provider for all models served by this client. */
+&nbsp;    override fun llmProvider(): LLMProvider = GeminiNanoLLMProvider
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Releases all ML Kit model instances created by this client. The client cannot be used afterwards;
+&nbsp;     * calling [close] again has no effect.
+&nbsp;     */
+&nbsp;    override fun close() {
+&nbsp;        if (!closed.compareAndSet(false, true)) return
+&nbsp;        var failure: Exception? = null
+&nbsp;        nanoModels.keys.toList().forEach { key -&gt;
+&nbsp;            try {
+&nbsp;                nanoModels.remove(key)?.close()
+&nbsp;            } catch (e: Exception) {
+&nbsp;                val first = failure
+&nbsp;                if (first == null) failure = e else first.addSuppressed(e)
+&nbsp;            }
+&nbsp;        }
+&nbsp;        failure?.let { throw it }
+&nbsp;    }
+&nbsp;
+&nbsp;    private fun validate(model: LLModel, tools: List&lt;ToolDescriptor&gt;) {
+&nbsp;        require(model.provider == GeminiNanoLLMProvider) {
+&nbsp;            &quot;Model ${model.id} is not a Gemini Nano model (provider: ${model.provider.id})&quot;
+&nbsp;        }
+&nbsp;        require(model.supports(LLMCapability.Completion)) {
+&nbsp;            &quot;Model ${model.id} does not support chat completions&quot;
+&nbsp;        }
+&nbsp;        require(tools.isEmpty()) { &quot;Tools are not supported by Gemini Nano client&quot; }
+&nbsp;    }
+&nbsp;
+&nbsp;    private fun modelFor(model: LLModel): GeminiNanoModel {
+&nbsp;        check(!closed.get()) { &quot;GeminiNanoLLMClient is closed&quot; }
+&nbsp;        val modelConfig = model.toModelConfig()
+&nbsp;        val nano = nanoModels.computeIfAbsent(model.id) { wrapErrors { modelFactory(modelConfig) } }
+&nbsp;        // close() may have taken its snapshot before this insert; release the model so it does not leak.
+&nbsp;        if (closed.get()) {
+&nbsp;            nanoModels.remove(model.id)?.close()
+&nbsp;            throw IllegalStateException(&quot;GeminiNanoLLMClient is closed&quot;)
+&nbsp;        }
+&nbsp;        return nano
+&nbsp;    }
+&nbsp;
+&nbsp;    private fun DownloadStatus.toGeminiNanoDownloadStatus(): GeminiNanoDownloadStatus = when (this) {
+&nbsp;        is DownloadStatus.DownloadStarted -&gt; GeminiNanoDownloadStatus.Started(bytesToDownload)
+&nbsp;        is DownloadStatus.DownloadProgress -&gt; GeminiNanoDownloadStatus.Progress(totalBytesDownloaded)
+&nbsp;        is DownloadStatus.DownloadCompleted -&gt; GeminiNanoDownloadStatus.Completed
+&nbsp;        is DownloadStatus.DownloadFailed -&gt; throw e.toClientException()
+&nbsp;    }
+&nbsp;
+&nbsp;    private inline fun &lt;T&gt; wrapErrors(block: () -&gt; T): T = try {
+&nbsp;        block()
+&nbsp;    } catch (e: CancellationException) {
+&nbsp;        throw e
+&nbsp;    } catch (e: LLMClientException) {
+&nbsp;        throw e
+&nbsp;    } catch (e: Exception) {
+&nbsp;        throw e.toClientException()
+&nbsp;    }
+&nbsp;
+&nbsp;    private fun Throwable.toClientException(): Throwable = when (this) {
+&nbsp;        is CancellationException, is LLMClientException -&gt; this
+&nbsp;        is GenAiException -&gt; LLMClientException(
+&nbsp;            clientName = clientName,
+&nbsp;            message = &quot;Gemini Nano request failed with ML Kit error code $errorCode: $message&quot;,
+&nbsp;            cause = this,
+&nbsp;        )
+&nbsp;        is Exception -&gt; LLMClientException(clientName = clientName, message = message, cause = this)
+&nbsp;        else -&gt; this
+&nbsp;    }
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2026-12-26 19:21</div>
+</div>
+</body>
+</html>

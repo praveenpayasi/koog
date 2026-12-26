@@ -1,0 +1,148 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>prompt-executor-gemini-nano-client Coverage Report > GeminiNanoModel</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope: prompt-executor-gemini-nano-client<span class="separator">|</span>    <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">ai.koog.prompt.executor.clients.gemininano</a>
+</div>
+
+<h1>Coverage Summary for Class: GeminiNanoModel (ai.koog.prompt.executor.clients.gemininano)</h1>
+
+<table class="coverageStats">
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Branch, %
+</th>
+</tr>
+<tr>
+  <td class="name">GeminiNanoModel</td>
+    <td class="coverageStat"/>
+</tr>
+
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package ai.koog.prompt.executor.clients.gemininano
+&nbsp;
+&nbsp;import com.google.mlkit.genai.common.DownloadStatus
+&nbsp;import com.google.mlkit.genai.prompt.GenerateContentRequest
+&nbsp;import com.google.mlkit.genai.prompt.GenerateContentResponse
+&nbsp;import com.google.mlkit.genai.prompt.GenerativeModel
+&nbsp;import kotlinx.coroutines.flow.Flow
+&nbsp;import kotlinx.coroutines.flow.map
+&nbsp;
+&nbsp;/**
+&nbsp; * Minimal view of an ML Kit [GenerativeModel] used by [GeminiNanoLLMClient].
+&nbsp; *
+&nbsp; * Keeps the client decoupled from ML Kit&#39;s response classes (which cannot be constructed outside ML Kit),
+&nbsp; * so request/response handling can be unit-tested on the JVM with a fake implementation.
+&nbsp; */
+&nbsp;internal interface GeminiNanoModel : AutoCloseable {
+&nbsp;    suspend fun checkStatus(): Int
+&nbsp;
+&nbsp;    fun download(): Flow&lt;DownloadStatus&gt;
+&nbsp;
+&nbsp;    suspend fun warmup()
+&nbsp;
+&nbsp;    suspend fun generateContent(request: GenerateContentRequest): GeminiNanoResponse
+&nbsp;
+&nbsp;    fun generateContentStream(request: GenerateContentRequest): Flow&lt;GeminiNanoResponse&gt;
+&nbsp;}
+&nbsp;
+&nbsp;/** Provider-neutral snapshot of an ML Kit [GenerateContentResponse] (or a single streamed chunk of it). */
+&nbsp;internal data class GeminiNanoResponse(
+&nbsp;    val candidates: List&lt;GeminiNanoCandidate&gt;,
+&nbsp;    val thoughts: List&lt;String&gt; = emptyList(),
+&nbsp;    val usage: GeminiNanoUsage? = null,
+&nbsp;)
+&nbsp;
+&nbsp;/** A single generated candidate; [finishReason] holds ML Kit&#39;s `Candidate.FinishReason` value, if any. */
+&nbsp;internal data class GeminiNanoCandidate(
+&nbsp;    val text: String,
+&nbsp;    val finishReason: Int? = null,
+&nbsp;)
+&nbsp;
+&nbsp;/** Token usage reported by ML Kit&#39;s `UsageMetadata`. */
+&nbsp;internal data class GeminiNanoUsage(
+&nbsp;    val promptTokenCount: Int,
+&nbsp;    val candidatesTokenCount: Int,
+&nbsp;    val totalTokenCount: Int,
+&nbsp;)
+&nbsp;
+&nbsp;/** [GeminiNanoModel] backed by a real ML Kit [GenerativeModel] that talks to Android AICore. */
+&nbsp;internal class MlKitGeminiNanoModel(private val delegate: GenerativeModel) : GeminiNanoModel {
+&nbsp;    override suspend fun checkStatus(): Int = delegate.checkStatus()
+&nbsp;
+&nbsp;    override fun download(): Flow&lt;DownloadStatus&gt; = delegate.download()
+&nbsp;
+&nbsp;    override suspend fun warmup() = delegate.warmup()
+&nbsp;
+&nbsp;    override suspend fun generateContent(request: GenerateContentRequest): GeminiNanoResponse =
+&nbsp;        delegate.generateContent(request).toGeminiNanoResponse()
+&nbsp;
+&nbsp;    override fun generateContentStream(request: GenerateContentRequest): Flow&lt;GeminiNanoResponse&gt; =
+&nbsp;        delegate.generateContentStream(request).map { it.toGeminiNanoResponse() }
+&nbsp;
+&nbsp;    override fun close() = delegate.close()
+&nbsp;}
+&nbsp;
+&nbsp;private fun GenerateContentResponse.toGeminiNanoResponse(): GeminiNanoResponse = GeminiNanoResponse(
+&nbsp;    candidates = candidates.map { GeminiNanoCandidate(text = it.text, finishReason = it.finishReason) },
+&nbsp;    thoughts = thoughtProcess.map { it.text },
+&nbsp;    usage = usageMetadata?.let {
+&nbsp;        GeminiNanoUsage(
+&nbsp;            promptTokenCount = it.promptTokenCount,
+&nbsp;            candidatesTokenCount = it.candidatesTokenCount,
+&nbsp;            totalTokenCount = it.totalTokenCount,
+&nbsp;        )
+&nbsp;    },
+&nbsp;)
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2026-12-26 19:21</div>
+</div>
+</body>
+</html>

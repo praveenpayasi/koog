@@ -1,0 +1,203 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Test results - Class ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest</title>
+<link href="css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="css/style.css" rel="stylesheet" type="text/css"/>
+<script src="js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>Class ai.koog.e2e.gemininano.GeminiNanoDeviceE2ETest</h1>
+<div class="breadcrumbs">
+<a href="index.html">all</a> &gt; 
+<a href="ai.koog.e2e.gemininano.html">ai.koog.e2e.gemininano</a> &gt; GeminiNanoDeviceE2ETest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">30</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="skipped">
+<div class="counter">5</div>
+<p>skipped</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">22.609s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>moto g34 5G - 15</th>
+</tr>
+</thead>
+<tr>
+<td>scenario[C1 Raw ML Kit status + generateContent match the client]</td>
+<td class="success">passed (0.775s)</td>
+</tr>
+<tr>
+<td>scenario[C2 Raw ML Kit download() matches the client's statuses]</td>
+<td class="success">passed (0.716s)</td>
+</tr>
+<tr>
+<td>scenario[H1 Generation returns text, finish reason, usage]</td>
+<td class="skipped">ignored (-)</td>
+</tr>
+<tr>
+<td>scenario[H2 Streaming emits text deltas then End]</td>
+<td class="skipped">ignored (-)</td>
+</tr>
+<tr>
+<td>scenario[H3 Multiple candidates (numberOfChoices = 3)]</td>
+<td class="skipped">ignored (-)</td>
+</tr>
+<tr>
+<td>scenario[H4 Thinking mode returns MessagePart.Reasoning]</td>
+<td class="skipped">ignored (-)</td>
+</tr>
+<tr>
+<td>scenario[H5 Download progress Started → Progress → Completed]</td>
+<td class="skipped">ignored (-)</td>
+</tr>
+<tr>
+<td>scenario[I1 Client needs no model file or path]</td>
+<td class="success">passed (1.429s)</td>
+</tr>
+<tr>
+<td>scenario[I2 checkAvailability() asks AICore for all 4 models]</td>
+<td class="success">passed (0.903s)</td>
+</tr>
+<tr>
+<td>scenario[I3 Graceful fallback when Nano is not ready]</td>
+<td class="success">passed (0.820s)</td>
+</tr>
+<tr>
+<td>scenario[I4 AIAgent with MultiLLMPromptExecutor on Nano Full]</td>
+<td class="success">passed (0.811s)</td>
+</tr>
+<tr>
+<td>scenario[L1 addCustomModel overrides by id, rejects unknown ids]</td>
+<td class="success">passed (0.717s)</td>
+</tr>
+<tr>
+<td>scenario[L2 close() is idempotent; use after close fails]</td>
+<td class="success">passed (0.682s)</td>
+</tr>
+<tr>
+<td>scenario[R1 warmup()]</td>
+<td class="success">passed (0.727s)</td>
+</tr>
+<tr>
+<td>scenario[R2 execute()]</td>
+<td class="success">passed (0.721s)</td>
+</tr>
+<tr>
+<td>scenario[R3 executeStreaming()]</td>
+<td class="success">passed (0.754s)</td>
+</tr>
+<tr>
+<td>scenario[R4 executeMultipleChoices(numberOfChoices = 2)]</td>
+<td class="success">passed (0.688s)</td>
+</tr>
+<tr>
+<td>scenario[R5 All params + enableThinking reach AICore]</td>
+<td class="success">passed (0.699s)</td>
+</tr>
+<tr>
+<td>scenario[R6 download() mirrors AICore; re-check availability after Completed]</td>
+<td class="success">passed (0.741s)</td>
+</tr>
+<tr>
+<td>scenario[V1 Tools are rejected (execute + streaming)]</td>
+<td class="success">passed (0.735s)</td>
+</tr>
+<tr>
+<td>scenario[V10 Multiple choices need the capability]</td>
+<td class="success">passed (0.707s)</td>
+</tr>
+<tr>
+<td>scenario[V11 moderate() is unsupported]</td>
+<td class="success">passed (0.715s)</td>
+</tr>
+<tr>
+<td>scenario[V2 Model from another provider is rejected]</td>
+<td class="success">passed (0.675s)</td>
+</tr>
+<tr>
+<td>scenario[V3 Image attachment is rejected]</td>
+<td class="success">passed (0.769s)</td>
+</tr>
+<tr>
+<td>scenario[V4 Tool call in history is rejected]</td>
+<td class="success">passed (0.768s)</td>
+</tr>
+<tr>
+<td>scenario[V5 Structured output (schema) is rejected]</td>
+<td class="success">passed (0.693s)</td>
+</tr>
+<tr>
+<td>scenario[V6 System-only prompt is rejected]</td>
+<td class="success">passed (0.696s)</td>
+</tr>
+<tr>
+<td>scenario[V7 Mistyped param names its key]</td>
+<td class="success">passed (0.660s)</td>
+</tr>
+<tr>
+<td>scenario[V8 Out-of-range topP rejected by ML Kit builder]</td>
+<td class="success">passed (0.715s)</td>
+</tr>
+<tr>
+<td>scenario[V9 numberOfChoices = 9 rejected by ML Kit builder]</td>
+<td class="success">passed (0.711s)</td>
+</tr>
+</table>
+</div>
+</div>
+<div id="footer">
+<p>Generated by 
+<a href="http://www.gradle.org">Gradle 8.14.3</a> at Dec 26, 2026, 7:23:54 PM</p>
+</div>
+</div>
+</body>

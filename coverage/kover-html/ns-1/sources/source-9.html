@@ -1,0 +1,244 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>prompt-executor-gemini-nano-client Coverage Report > GeminiNanoLLModelsKt</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope: prompt-executor-gemini-nano-client<span class="separator">|</span>    <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">ai.koog.prompt.executor.clients.gemininano</a>
+</div>
+
+<h1>Coverage Summary for Class: GeminiNanoLLModelsKt (ai.koog.prompt.executor.clients.gemininano)</h1>
+
+<table class="coverageStats">
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Class, %
+</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Branch, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+<th class="coverageStat 
+">
+  Instruction, %
+</th>
+</tr>
+<tr>
+  <td class="name">GeminiNanoLLModelsKt</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (2/2)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (4/4)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (13/13)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (125/125)
+  </span>
+</td>
+</tr>
+
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package ai.koog.prompt.executor.clients.gemininano
+&nbsp;
+&nbsp;import ai.koog.prompt.executor.clients.LLModelDefinitions
+&nbsp;import ai.koog.prompt.llm.LLMCapability
+&nbsp;import ai.koog.prompt.llm.LLMProvider
+&nbsp;import ai.koog.prompt.llm.LLModel
+&nbsp;import com.google.mlkit.genai.prompt.ModelConfig
+&nbsp;import com.google.mlkit.genai.prompt.ModelPreference
+&nbsp;import com.google.mlkit.genai.prompt.ModelReleaseStage
+&nbsp;import java.util.concurrent.ConcurrentHashMap
+&nbsp;
+&nbsp;/** LLM provider identifier for on-device Gemini Nano inference via Android AICore (ML Kit GenAI Prompt API). */
+&nbsp;public data object GeminiNanoLLMProvider : LLMProvider(&quot;android-gemini-nano&quot;, &quot;Gemini Nano&quot;)
+&nbsp;
+&nbsp;/**
+&nbsp; * Catalog of Gemini Nano [LLModel] definitions served by Android AICore through the ML Kit GenAI Prompt API.
+&nbsp; *
+&nbsp; * Gemini Nano is not a downloadable model file: AICore picks the concrete model that is installed on the device.
+&nbsp; * Each definition maps to an ML Kit `ModelConfig` (model preference + release stage) instead of a model file.
+&nbsp; *
+&nbsp; * The context window is shared between input and output tokens and is typically about 4,000 tokens; the exact
+&nbsp; * per-device limit is reported by ML Kit&#39;s `GenerativeModel.getTokenLimit()`.
+&nbsp; */
+&nbsp;public object GeminiNanoLLModels : LLModelDefinitions {
+&nbsp;    private const val CONTEXT_LENGTH: Long = 4_000
+&nbsp;
+&nbsp;    private val nanoCapabilities: List&lt;LLMCapability&gt; = listOf(
+&nbsp;        LLMCapability.Completion,
+&nbsp;        LLMCapability.Temperature,
+&nbsp;        LLMCapability.MultipleChoices,
+&nbsp;    )
+&nbsp;
+&nbsp;    /** Stable Gemini Nano model optimized for the fullest capabilities (ML Kit&#39;s default model config). */
+&nbsp;    public val Full: LLModel = LLModel(
+&nbsp;        provider = GeminiNanoLLMProvider,
+&nbsp;        id = &quot;gemini-nano-full&quot;,
+&nbsp;        capabilities = nanoCapabilities,
+&nbsp;        contextLength = CONTEXT_LENGTH,
+&nbsp;    )
+&nbsp;
+&nbsp;    /** Stable Gemini Nano model optimized for lower latency. */
+&nbsp;    public val Fast: LLModel = LLModel(
+&nbsp;        provider = GeminiNanoLLMProvider,
+&nbsp;        id = &quot;gemini-nano-fast&quot;,
+&nbsp;        capabilities = nanoCapabilities,
+&nbsp;        contextLength = CONTEXT_LENGTH,
+&nbsp;    )
+&nbsp;
+&nbsp;    /** Preview-stage Gemini Nano model optimized for the fullest capabilities. Availability depends on the device. */
+&nbsp;    public val FullPreview: LLModel = LLModel(
+&nbsp;        provider = GeminiNanoLLMProvider,
+&nbsp;        id = &quot;gemini-nano-full-preview&quot;,
+&nbsp;        capabilities = nanoCapabilities,
+&nbsp;        contextLength = CONTEXT_LENGTH,
+&nbsp;    )
+&nbsp;
+&nbsp;    /** Preview-stage Gemini Nano model optimized for lower latency. Availability depends on the device. */
+&nbsp;    public val FastPreview: LLModel = LLModel(
+&nbsp;        provider = GeminiNanoLLMProvider,
+&nbsp;        id = &quot;gemini-nano-fast-preview&quot;,
+&nbsp;        capabilities = nanoCapabilities,
+&nbsp;        contextLength = CONTEXT_LENGTH,
+&nbsp;    )
+&nbsp;
+&nbsp;    private val supportedModels: List&lt;LLModel&gt; = listOf(Full, Fast, FullPreview, FastPreview)
+&nbsp;
+&nbsp;    private val overrides = ConcurrentHashMap&lt;String, LLModel&gt;()
+&nbsp;
+&nbsp;    /** The built-in definitions, each replaced by its override registered via [addCustomModel], if any. */
+&nbsp;    override val models: List&lt;LLModel&gt;
+&nbsp;        get() = supportedModels.map { overrides[it.id] ?: it }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Overrides the built-in definition that has the same id as [model], e.g. to change its capabilities or
+&nbsp;     * context length. Registering another model with the same id replaces the previous override.
+&nbsp;     *
+&nbsp;     * Because AICore selects the concrete model, [model] must reuse the id of a built-in definition
+&nbsp;     * (`gemini-nano-full`, `gemini-nano-fast`, `gemini-nano-full-preview` or `gemini-nano-fast-preview`).
+&nbsp;     *
+&nbsp;     * @throws IllegalArgumentException if the provider is not [GeminiNanoLLMProvider] or the id is unknown.
+&nbsp;     */
+&nbsp;    override fun addCustomModel(model: LLModel) {
+&nbsp;        require(model.provider == GeminiNanoLLMProvider) { &quot;Model provider must be Gemini Nano&quot; }
+&nbsp;        require(model.id in modelConfigSpecs) {
+&nbsp;            &quot;Unknown Gemini Nano model id &#39;${model.id}&#39;. Supported ids: ${modelConfigSpecs.keys.joinToString()}&quot;
+&nbsp;        }
+&nbsp;        overrides[model.id] = model
+&nbsp;    }
+&nbsp;}
+&nbsp;
+&nbsp;private data class ModelConfigSpec(val preference: Int, val releaseStage: Int)
+&nbsp;
+<b class="fc">&nbsp;private val modelConfigSpecs: Map&lt;String, ModelConfigSpec&gt; = mapOf(</b>
+<b class="fc">&nbsp;    GeminiNanoLLModels.Full.id to ModelConfigSpec(ModelPreference.FULL, ModelReleaseStage.STABLE),</b>
+<b class="fc">&nbsp;    GeminiNanoLLModels.Fast.id to ModelConfigSpec(ModelPreference.FAST, ModelReleaseStage.STABLE),</b>
+<b class="fc">&nbsp;    GeminiNanoLLModels.FullPreview.id to ModelConfigSpec(ModelPreference.FULL, ModelReleaseStage.PREVIEW),</b>
+<b class="fc">&nbsp;    GeminiNanoLLModels.FastPreview.id to ModelConfigSpec(ModelPreference.FAST, ModelReleaseStage.PREVIEW),</b>
+&nbsp;)
+&nbsp;
+&nbsp;/**
+&nbsp; * Maps a Gemini Nano [LLModel] to the ML Kit [ModelConfig] that selects the matching on-device model.
+&nbsp; *
+&nbsp; * @throws IllegalArgumentException if the model does not belong to [GeminiNanoLLMProvider] or its id is unknown.
+&nbsp; */
+&nbsp;internal fun LLModel.toModelConfig(): ModelConfig {
+<b class="fc">&nbsp;    require(provider == GeminiNanoLLMProvider) {</b>
+<b class="fc">&nbsp;        &quot;Model $id is not a Gemini Nano model (provider: ${provider.id})&quot;</b>
+&nbsp;    }
+<b class="fc">&nbsp;    val spec = requireNotNull(modelConfigSpecs[id]) {</b>
+<b class="fc">&nbsp;        &quot;Unknown Gemini Nano model id &#39;$id&#39;. Supported ids: ${modelConfigSpecs.keys.joinToString()}&quot;</b>
+&nbsp;    }
+<b class="fc">&nbsp;    return ModelConfig.builder().apply {</b>
+<b class="fc">&nbsp;        preference = spec.preference</b>
+<b class="fc">&nbsp;        releaseStage = spec.releaseStage</b>
+<b class="fc">&nbsp;    }.build()</b>
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2026-12-26 19:21</div>
+</div>
+</body>
+</html>

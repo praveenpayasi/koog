@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-26T13:51:28.013Z" hostname="MB-MAACOR00041.local" time="0.215">
+  <properties/>
+  <testcase name="testDownloadIsLazyAndFailureIsThrown" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.154"/>
+  <testcase name="testEmptyCandidatesFailWithClientException" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.002"/>
+  <testcase name="testOtherExceptionsAreWrappedInClientException" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.001"/>
+  <testcase name="testToolsAndForeignModelsAreRejected" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.028"/>
+  <testcase name="testAvailabilityDownloadAndWarmupUseDefaultModel" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.003"/>
+  <testcase name="testCloseReleasesEveryCachedModelOnce" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.002"/>
+  <testcase name="testStreamingDoesNotWrapCollectorExceptions" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.007"/>
+  <testcase name="testCancellationIsNotWrapped" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.002"/>
+  <testcase name="testStreamingEmitsDeltasAndEndFrame" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.006"/>
+  <testcase name="testExecuteMultipleChoicesReturnsAllCandidates" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.001"/>
+  <testcase name="testModerationIsNotSupported" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.001"/>
+  <testcase name="testStreamingWithoutFinishReasonFailsAsIncomplete" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.001"/>
+  <testcase name="testExecuteMultipleChoicesRequiresCapability" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.001"/>
+  <testcase name="testExecuteReturnsFirstCandidate" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.001"/>
+  <testcase name="testMlKitErrorsAreWrappedInClientException" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.003"/>
+  <testcase name="testModelsAndProvider" classname="ai.koog.prompt.executor.clients.gemininano.GeminiNanoLLMClientTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

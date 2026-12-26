@@ -1,0 +1,251 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>prompt-executor-gemini-nano-client Coverage Report > GeminiNanoParamKeys</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope: prompt-executor-gemini-nano-client<span class="separator">|</span>    <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">ai.koog.prompt.executor.clients.gemininano</a>
+</div>
+
+<h1>Coverage Summary for Class: GeminiNanoParamKeys (ai.koog.prompt.executor.clients.gemininano)</h1>
+
+<table class="coverageStats">
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Branch, %
+</th>
+</tr>
+<tr>
+  <td class="name">GeminiNanoParamKeys</td>
+    <td class="coverageStat"/>
+</tr>
+
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package ai.koog.prompt.executor.clients.gemininano
+&nbsp;
+&nbsp;import ai.koog.prompt.Prompt
+&nbsp;import ai.koog.prompt.llm.LLModel
+&nbsp;import ai.koog.prompt.message.Message
+&nbsp;import ai.koog.prompt.message.MessagePart
+&nbsp;import ai.koog.prompt.message.ResponseMetaInfo
+&nbsp;import ai.koog.prompt.params.LLMParams
+&nbsp;import ai.koog.utils.time.KoogClock
+&nbsp;import com.google.mlkit.genai.prompt.Candidate
+&nbsp;import com.google.mlkit.genai.prompt.Content
+&nbsp;import com.google.mlkit.genai.prompt.GenerateContentRequest
+&nbsp;import com.google.mlkit.genai.prompt.SystemInstruction
+&nbsp;import com.google.mlkit.genai.prompt.TextPart
+&nbsp;import kotlinx.serialization.json.JsonElement
+&nbsp;import kotlinx.serialization.json.JsonNull
+&nbsp;import kotlinx.serialization.json.JsonPrimitive
+&nbsp;import kotlinx.serialization.json.boolean
+&nbsp;import kotlinx.serialization.json.double
+&nbsp;import kotlinx.serialization.json.int
+&nbsp;import kotlinx.serialization.json.jsonPrimitive
+&nbsp;import kotlin.time.ExperimentalTime
+&nbsp;
+&nbsp;/**
+&nbsp; * Keys of [LLMParams.additionalProperties] that [GeminiNanoLLMClient] forwards to ML Kit&#39;s `GenerateContentRequest`.
+&nbsp; *
+&nbsp; * `topK`, `topP` and `seed` use the same keys as the LiteRT client so params can be shared between on-device clients.
+&nbsp; * Out-of-range values are rejected by ML Kit with an [IllegalArgumentException].
+&nbsp; */
+&nbsp;public object GeminiNanoParamKeys {
+&nbsp;    /** Number of highest-probability tokens to sample from; JSON integer greater than 0. */
+&nbsp;    public const val TOP_K: String = &quot;topK&quot;
+&nbsp;
+&nbsp;    /** Cumulative probability threshold for nucleus sampling; JSON number in `0.0..1.0`. */
+&nbsp;    public const val TOP_P: String = &quot;topP&quot;
+&nbsp;
+&nbsp;    /** Random seed for reproducible sampling; non-negative JSON integer. */
+&nbsp;    public const val SEED: String = &quot;seed&quot;
+&nbsp;
+&nbsp;    /** Whether the model should produce reasoning (&quot;thinking&quot;) before answering; JSON boolean. */
+&nbsp;    public const val ENABLE_THINKING: String = &quot;enableThinking&quot;
+&nbsp;}
+&nbsp;
+&nbsp;private data class PendingContent(val role: Int, val texts: MutableList&lt;String&gt;)
+&nbsp;
+&nbsp;/**
+&nbsp; * Converts a Koog [Prompt] into an ML Kit [GenerateContentRequest].
+&nbsp; *
+&nbsp; * - All [Message.System] messages are joined into a single ML Kit `SystemInstruction`.
+&nbsp; * - [Message.User] and [Message.Assistant] text parts become `USER` / `MODEL` contents;
+&nbsp; *   consecutive messages with the same role are merged into one content.
+&nbsp; * - Assistant [MessagePart.Reasoning] parts are dropped (they are model output, not context).
+&nbsp; *
+&nbsp; * @param numberOfChoices Overrides [LLMParams.numberOfChoices] when set (used by multiple-choice execution).
+&nbsp; * @throws UnsupportedOperationException if the prompt contains attachments, tool calls or tool results,
+&nbsp; *   or requests structured output via [LLMParams.schema].
+&nbsp; * @throws IllegalArgumentException if the prompt has no user/assistant text or a parameter is out of the range
+&nbsp; *   accepted by ML Kit.
+&nbsp; */
+&nbsp;internal fun Prompt.toGenerateContentRequest(numberOfChoices: Int? = params.numberOfChoices): GenerateContentRequest {
+&nbsp;    if (params.schema != null) {
+&nbsp;        throw UnsupportedOperationException(&quot;Structured output (LLMParams.schema) is not supported by Gemini Nano client&quot;)
+&nbsp;    }
+&nbsp;
+&nbsp;    val systemTexts = mutableListOf&lt;String&gt;()
+&nbsp;    val contents = mutableListOf&lt;PendingContent&gt;()
+&nbsp;
+&nbsp;    fun append(role: Int, text: String) {
+&nbsp;        val last = contents.lastOrNull()
+&nbsp;        if (last != null &amp;&amp; last.role == role) {
+&nbsp;            last.texts += text
+&nbsp;        } else {
+&nbsp;            contents += PendingContent(role, mutableListOf(text))
+&nbsp;        }
+&nbsp;    }
+&nbsp;
+&nbsp;    messages.forEach { message -&gt;
+&nbsp;        when (message) {
+&nbsp;            is Message.System -&gt; message.parts.mapTo(systemTexts) { it.text }
+&nbsp;
+&nbsp;            is Message.User -&gt; message.parts.forEach { part -&gt;
+&nbsp;                when (part) {
+&nbsp;                    is MessagePart.Text -&gt; append(Content.Role.USER, part.text)
+&nbsp;                    is MessagePart.Attachment -&gt; unsupported(&quot;Attachments&quot;)
+&nbsp;                    is MessagePart.Tool.Result -&gt; unsupported(&quot;Tool results&quot;)
+&nbsp;                }
+&nbsp;            }
+&nbsp;
+&nbsp;            is Message.Assistant -&gt; message.parts.forEach { part -&gt;
+&nbsp;                when (part) {
+&nbsp;                    is MessagePart.Text -&gt; append(Content.Role.MODEL, part.text)
+&nbsp;                    is MessagePart.Reasoning -&gt; Unit
+&nbsp;                    is MessagePart.Attachment -&gt; unsupported(&quot;Attachments&quot;)
+&nbsp;                    is MessagePart.Tool.Call -&gt; unsupported(&quot;Tool calls&quot;)
+&nbsp;                }
+&nbsp;            }
+&nbsp;        }
+&nbsp;    }
+&nbsp;
+&nbsp;    require(contents.isNotEmpty()) { &quot;Prompt must contain at least one user or assistant text message&quot; }
+&nbsp;
+&nbsp;    val mlKitContents = contents.map { pending -&gt;
+&nbsp;        Content.Builder().apply {
+&nbsp;            role = pending.role
+&nbsp;            pending.texts.forEach { addPart(TextPart(it)) }
+&nbsp;        }.build()
+&nbsp;    }
+&nbsp;
+&nbsp;    val properties = params.additionalProperties
+&nbsp;    return GenerateContentRequest.Builder(mlKitContents).apply {
+&nbsp;        if (systemTexts.isNotEmpty()) {
+&nbsp;            systemInstruction = SystemInstruction(systemTexts.joinToString(&quot;\n&quot;))
+&nbsp;        }
+&nbsp;        temperature = params.temperature?.toFloat()
+&nbsp;        maxOutputTokens = params.maxTokens
+&nbsp;        candidateCount = numberOfChoices
+&nbsp;        topK = properties.readParam(GeminiNanoParamKeys.TOP_K, &quot;an Int&quot;) { it.int }
+&nbsp;        topP = properties.readParam(GeminiNanoParamKeys.TOP_P, &quot;a number&quot;) { it.double.toFloat() }
+&nbsp;        seed = properties.readParam(GeminiNanoParamKeys.SEED, &quot;an Int&quot;) { it.int }
+&nbsp;        properties.readParam(GeminiNanoParamKeys.ENABLE_THINKING, &quot;a Boolean&quot;) { it.boolean }
+&nbsp;            ?.let { enableThinking = it }
+&nbsp;    }.build()
+&nbsp;}
+&nbsp;
+&nbsp;private inline fun &lt;T&gt; Map&lt;String, JsonElement&gt;?.readParam(key: String, expected: String, read: (JsonPrimitive) -&gt; T): T? {
+&nbsp;    val element = this?.get(key) ?: return null
+&nbsp;    if (element is JsonNull) return null
+&nbsp;    return try {
+&nbsp;        read(element.jsonPrimitive)
+&nbsp;    } catch (e: RuntimeException) {
+&nbsp;        // kotlinx.serialization reports type mismatches as IllegalArgumentException or IllegalStateException
+&nbsp;        throw IllegalArgumentException(&quot;additionalProperties[&#39;$key&#39;] must be $expected, but was $element&quot;, e)
+&nbsp;    }
+&nbsp;}
+&nbsp;
+&nbsp;private fun unsupported(what: String): Nothing =
+&nbsp;    throw UnsupportedOperationException(&quot;$what are not supported by Gemini Nano client&quot;)
+&nbsp;
+&nbsp;/** Maps ML Kit&#39;s `Candidate.FinishReason` value to Koog&#39;s finish reason string. */
+&nbsp;internal fun Int?.toFinishReason(): String? = when (this) {
+&nbsp;    null -&gt; null
+&nbsp;    Candidate.FinishReason.STOP -&gt; &quot;STOP&quot;
+&nbsp;    Candidate.FinishReason.MAX_TOKENS -&gt; &quot;MAX_TOKENS&quot;
+&nbsp;    Candidate.FinishReason.OTHER -&gt; &quot;OTHER&quot;
+&nbsp;    else -&gt; &quot;UNKNOWN($this)&quot;
+&nbsp;}
+&nbsp;
+&nbsp;@OptIn(ExperimentalTime::class)
+&nbsp;internal fun GeminiNanoUsage?.toResponseMetaInfo(clock: KoogClock, model: LLModel): ResponseMetaInfo =
+&nbsp;    ResponseMetaInfo.create(
+&nbsp;        clock = clock,
+&nbsp;        totalTokensCount = this?.totalTokenCount,
+&nbsp;        inputTokensCount = this?.promptTokenCount,
+&nbsp;        outputTokensCount = this?.candidatesTokenCount,
+&nbsp;        modelId = model.id,
+&nbsp;    )
+&nbsp;
+&nbsp;/**
+&nbsp; * Converts a complete (non-streaming) [GeminiNanoResponse] into one [Message.Assistant] per candidate.
+&nbsp; *
+&nbsp; * When thinking is enabled, the thought for candidate `i` (if present) is emitted as a [MessagePart.Reasoning]
+&nbsp; * part before the candidate&#39;s text.
+&nbsp; */
+&nbsp;@OptIn(ExperimentalTime::class)
+&nbsp;internal fun GeminiNanoResponse.toAssistantMessages(clock: KoogClock, model: LLModel): List&lt;Message.Assistant&gt; {
+&nbsp;    val metaInfo = usage.toResponseMetaInfo(clock, model)
+&nbsp;    return candidates.mapIndexed { index, candidate -&gt;
+&nbsp;        val parts = buildList&lt;MessagePart.ResponsePart&gt; {
+&nbsp;            thoughts.getOrNull(index)?.takeIf { it.isNotEmpty() }?.let { add(MessagePart.Reasoning(it)) }
+&nbsp;            add(MessagePart.Text(candidate.text))
+&nbsp;        }
+&nbsp;        Message.Assistant(
+&nbsp;            parts = parts,
+&nbsp;            metaInfo = metaInfo,
+&nbsp;            finishReason = candidate.finishReason.toFinishReason(),
+&nbsp;        )
+&nbsp;    }
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2026-12-26 19:21</div>
+</div>
+</body>
+</html>
