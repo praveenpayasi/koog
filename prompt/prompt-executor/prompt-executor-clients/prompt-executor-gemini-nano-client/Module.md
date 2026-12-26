@@ -47,10 +47,10 @@ val nanoReady = when (client.checkAvailability()) {
             when (status) {
                 is GeminiNanoDownloadStatus.Started -> println("Downloading ${status.bytesToDownload} bytes")
                 is GeminiNanoDownloadStatus.Progress -> println("Downloaded ${status.totalBytesDownloaded} bytes")
-                GeminiNanoDownloadStatus.Completed -> println("Gemini Nano is ready")
+                GeminiNanoDownloadStatus.Completed -> println("Download finished")
             }
         }
-        true
+        client.checkAvailability() == GeminiNanoAvailability.Available
     } catch (e: LLMClientException) {
         false // e.cause is ML Kit's GenAiException
     }
@@ -63,7 +63,8 @@ if (nanoReady) client.warmup()
 ```
 
 `download()` returns a cold flow: the download starts when it is collected, and a failed download is thrown as
-`LLMClientException`.
+`LLMClientException`. ML Kit can emit `Completed` even when the model stays unavailable (seen on a device without
+AICore), so check availability again after the download.
 
 ---
 

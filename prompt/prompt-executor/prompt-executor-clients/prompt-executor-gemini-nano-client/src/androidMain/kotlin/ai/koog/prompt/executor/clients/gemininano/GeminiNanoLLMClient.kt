@@ -106,6 +106,8 @@ public class GeminiNanoLLMClient internal constructor(
      * [GeminiNanoAvailability.Downloading].
      *
      * The flow throws [LLMClientException] (with ML Kit's [GenAiException] as the cause) if the download fails.
+     * ML Kit can emit [GeminiNanoDownloadStatus.Completed] even when the model stays unavailable, so call
+     * [checkAvailability] after the flow completes.
      */
     public fun download(model: LLModel = config.defaultModel): Flow<GeminiNanoDownloadStatus> = flow {
         modelFor(model).download()

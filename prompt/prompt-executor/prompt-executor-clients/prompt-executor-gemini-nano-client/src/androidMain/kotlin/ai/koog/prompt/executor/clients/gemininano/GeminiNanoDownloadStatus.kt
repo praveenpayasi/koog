@@ -13,6 +13,12 @@ public sealed interface GeminiNanoDownloadStatus {
     /** [totalBytesDownloaded] bytes have been downloaded so far. */
     public data class Progress(val totalBytesDownloaded: Long) : GeminiNanoDownloadStatus
 
-    /** The model is downloaded and ready for inference. */
+    /**
+     * AICore reports that the download finished.
+     *
+     * ML Kit can also report this for a model that cannot be used on the device (for example when AICore is not
+     * installed, the status stays [GeminiNanoAvailability.Unavailable]), so confirm with
+     * [GeminiNanoLLMClient.checkAvailability] before relying on the model.
+     */
     public data object Completed : GeminiNanoDownloadStatus
 }
