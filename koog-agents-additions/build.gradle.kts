@@ -15,6 +15,7 @@ val excluded = setOf(
     ":agents:agents-features:agents-features-chat-history-jdbc", // Optional JDBC chat history provider
     ":agents:agents-features:agents-features-chat-history-aws", // Optional AWS chat history provider
     ":agents:agents-features:agents-features-persistence-jdbc", // Optional JDBC persistence provider
+    ":prompt:prompt-executor:prompt-executor-clients:prompt-executor-gemini-nano-client", // Optional Android-only provider (minSdk 26, ML Kit/AICore)
     ":agents:agents-mcp-server",
     ":integration-tests",
     ":test-utils",

@@ -155,6 +155,7 @@ A stable module at version `X.Y.Z` is always compatible with a beta module at ve
 | `prompt-cache-redis` | `1.0.0-beta` |
 | `prompt-executor-dashscope-client` | `1.0.0-beta` |
 | `prompt-executor-deepseek-client` | `1.0.0-beta` |
+| `prompt-executor-gemini-nano-client` | `1.0.0-beta` |
 | `prompt-executor-google-client` | `1.0.0-beta` |
 | `prompt-executor-litert-client` | `1.0.0-beta` |
 | `prompt-executor-llms-all` | `1.0.0-beta` |
